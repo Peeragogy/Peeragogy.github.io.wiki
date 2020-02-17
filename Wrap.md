@@ -4,7 +4,7 @@ This is where we will organize materials for the monthly [wraps of our work](htt
 ## 17 Feb 2020 by Charlie
 On Monday we had two simultaneous sessions:
 * Charlotte, Robert, and Lisa met in the general Jitsi peeroagogy room
-* * I joined the one with Charlotte late and Robert had a question about how we move our writing from staging to production?
+ * I joined the one with Charlotte late and Robert had a question about how we move our writing from staging to production?
 *** I mentioned how we do initial work in Google Docs, Hack MD, and/or floobits and how it then eventually gets moved to the GitHub repository.
 *** Robert was curious to learn more about how that works and how it goes from markdown in GitHub to an ePub with internal links.
 ** Charlotte found this cool project we'd talked about before that prints out open source literature across the globe
