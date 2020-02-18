@@ -16,3 +16,7 @@ Two works in progress looking for people's eyes and thoughts are our starter pac
 
 We put our Heartbeat pattern into practice by finding common times we could meet across time zones. We successfully put it into practice in January and met multiple times a week! I also committed to writing these monthly, so please check back in early March for a fresh issue!!
 
+## Monthly Mixtape
+
+* [Andy Fox featuring Laura: Fly Away](https://www.youtube.com/watch?v=3lPrV8t2m0A)
+* [The Knife: Heartbeats](https://www.youtube.com/watch?v=pPD8Ja64mRU)
