@@ -18,5 +18,5 @@ We put our Heartbeat pattern into practice by finding common times we could meet
 
 ## Monthly Mixtape
 
-* [Andy Fox featuring Laura: Fly Away](https://www.youtube.com/watch?v=3lPrV8t2m0A)
-* [The Knife: Heartbeats](https://www.youtube.com/watch?v=pPD8Ja64mRU)
+1. [Andy Fox featuring Laura: Fly Away](https://www.youtube.com/watch?v=3lPrV8t2m0A)
+2. [The Knife: Heartbeats](https://www.youtube.com/watch?v=pPD8Ja64mRU)
