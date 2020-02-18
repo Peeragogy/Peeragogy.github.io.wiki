@@ -1,5 +1,9 @@
 This is where we will organize materials for the monthly [wraps of our work](https://peeragogy.github.io/pattern-wrapper.html).
 
+# Previously
+
+- [January 2020](https://github.com/Peeragogy/Peeragogy.github.io/wiki/January-2020-by-Charlie)
+
 # February 2020
 
 ## 17 Feb 2020 by Charlie
