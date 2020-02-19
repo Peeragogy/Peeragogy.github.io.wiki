@@ -26,8 +26,8 @@ These blog posts will be  skeletons for mini versions of the handbook on specifi
 * Public [Google Group](https://en.wikipedia.org/wiki/Google_Groups) email [peeragogy@googlegroups.com](mailto:peeragogy@googlegroups.com)
 * Private email [peeragogy@gmail.com](mailto:peeragogy@gmail.com)
 * Twitter [https://twitter.com/peeragogy](https://twitter.com/peeragogy)
-* Facebook [https://www.facebook.com/peeragogy/](https://www.facebook.com/peeragogy)
-* GitHub [https://github.com/Peeragogy/](https://github.com/Peeragogy)
+* Facebook [https://www.facebook.com/peeragogy](https://www.facebook.com/peeragogy)
+* GitHub [https://github.com/Peeragogy](https://github.com/Peeragogy)
 
 ## About this Page
 
