@@ -27,7 +27,7 @@ During that March meeting our discussion topics included:
 
 The community organization chat reminded us of the community lifting itself up by its bootstraps story we quoted in our first paragogy paper (Corneli, J. and Danoff, C. 2011. [Paragogy](http://ceur-ws.org/Vol-739/paper_5.pdf). Proceedings of the 6th Open Knowledge Conference. “Paragogy is a theory of peer learning: we endeavor to say how it works, and how it works best. This paper outlines paragogy’s contemporary relevance and expounds its principles, showing their connections to other theories. We present an extended example of paragogy in practice, where we use it to evaluate our experiences working at the Peer 2 Peer University (P2PU).”): 
 
-> A. T. Ariyaratne’s essay on Rural Self Help, one of the foundational writings of the [Sarvodaya Shramadana](https://www.sarvodaya.org) movement in Sri Lanka 6 , begins:
+> A. T. Ariyaratne’s essay on Rural Self Help, one of the foundational writings of the [Sarvodaya Shramadana](https://www.sarvodaya.org) movement in Sri Lanka 6, begins:
 > 
 > “Nobody needs to teach rural communities about ‘group effort’ and ‘self-help’. […] The real question, therefore, is to examine what are the constraints that exist inhibiting the expression of their group effort and self-help qualities designed to improve food and nutrition levels, clothing,shelter, health, sanitation, education and cultural life?”
 > 
