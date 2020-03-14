@@ -6,6 +6,7 @@
 = Joe's Course =
 
 * [https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view Pilot course syllabus and notes]
+* [https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w/edit?ts=5e29c594 additional course notes]
 * [https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT videos]
 
 = Use PAR to do organize these? =
