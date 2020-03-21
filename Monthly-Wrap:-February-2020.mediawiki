@@ -1,19 +1,22 @@
-Maybe use a [https://twitter.com/Danoff/status/1234639456986128384 PAR] to structure these wraps?
+= Nutshell =
+
+= Intro =
+
+Happy [https://en.wikipedia.org/wiki/Women's_History_Month Women's History Month] and happy [https://www.worldwaterday.org/ World Water Day]!
+
+From all of us here on the Peeragogy Project we wish you all to be healthy.
+
+As you may already know dear reader purpose of this wrap is to answer what did we do in last month in Feb?
+
+Use a [https://twitter.com/Danoff/status/1234639456986128384 PAR] to structure this section?
 
 Peeragogical Action Review 
 
-1. Review the intention: what do we expect to learn or make together?
-
-2. Establish what is happening: what and how are we learning?
-
-3. What are some different perspectives on what’s happening?
-
-4. What did we learn or change?
-
-5. What else should we change going forward?
-
-
-= What did we do in last month in Feb? =
+# Review the intention: what do we expect to learn or make together?
+# Establish what is happening: what and how are we learning?
+# What are some different perspectives on what’s happening?
+# What did we learn or change?
+# What else should we change going forward?
 
 == Monday Editing Sessions ==
 
@@ -45,8 +48,5 @@ Peeragogical Action Review
 Please edit, comment on, and/or read these drafts below! 
 
 * [https://docs.google.com/document/d/1w2JZhpkrYYKknpJSSJgz23PPYxI31Cu1eWvw8I9ZraM/edit?usp=sharing Peeragogy Starter Pack] We originally prepared this short “Starter Pack” for Public Domain Day 2020. It is meant to help you learn more about how to use peeragogy in your own work, and how to participate in our project. 
-
-* [https://docs.google.com/document/d/1v2TxWlYKqXuD2USl1Sb1OzCknZzTHjli1QCn7RrAQek/edit?usp=sharing Peeragogy Project
-Handbook Version 4 Manuscript - Roadmap]
-
-* [https://docs.google.com/document/d/1IjBxK1lhgbnW03dJB75_V6XlUnlkW3SC2QtY0KM7ksw/edit Transparent Copy of Peeragogy.edu (Greatest Flops Remixed)] paper we planning to submit to [https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation Call for Papers for a Special Issue from the 3rd International Conference on Anticipation] back in October we presented [http://anticipationconference.org/wp-content/uploads/2019/10/Anticipation_2019_paper_113.pdf A fictional peeragogical anticipatory learning exploration] at the [http://anticipationconference.org/programme/ Anticipation Conference] 
+* [https://docs.google.com/document/d/1v2TxWlYKqXuD2USl1Sb1OzCknZzTHjli1QCn7RrAQek/edit?usp=sharing Peeragogy Project Handbook Version 4 Manuscript - Roadmap]
+* [https://docs.google.com/document/d/1IjBxK1lhgbnW03dJB75_V6XlUnlkW3SC2QtY0KM7ksw/edit Transparent Copy of Peeragogy.edu (Greatest Flops Remixed)] paper we're planning to submit to [https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation Call for Papers for a Special Issue from the 3rd International Conference on Anticipation] back in October we presented [http://anticipationconference.org/wp-content/uploads/2019/10/Anticipation_2019_paper_113.pdf A fictional peeragogical anticipatory learning exploration] at the [http://anticipationconference.org/programme/ Anticipation Conference] 
