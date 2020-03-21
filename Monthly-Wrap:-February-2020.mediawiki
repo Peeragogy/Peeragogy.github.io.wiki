@@ -2,9 +2,9 @@
 
 = Intro =
 
-Happy [https://en.wikipedia.org/wiki/Women's_History_Month Women's History Month] and happy [https://www.worldwaterday.org/ World Water Day]!
+Happy [https://en.wikipedia.org/wiki/Women's_History_Month Women's History Month] and happy [https://www.worldwaterday.org/ World Water Day]! 
 
-From all of us here on the Peeragogy Project we wish you all to be healthy in this [https://www.who.int/emergencies/diseases/novel-coronavirus-2019 complex time].
+All of us involved with peeragogy wish you to be healthy in this [https://www.who.int/emergencies/diseases/novel-coronavirus-2019 complex time], dear reader.
 
 As you may already know dear reader purpose of this wrap is to answer what did we do in last month in Feb? To start and answer that we're going to use a [https://twitter.com/Danoff/status/1234639456986128384 PAR]!
 
@@ -46,7 +46,7 @@ As you may already know dear reader purpose of this wrap is to answer what did w
 
 = What're we doing this month = 
 
- latest draft of handbook]
+We've been intrigued by the work of some projects in response to the
 
 == In-progress Documents open for edits ==
 
