@@ -1,12 +1,13 @@
-= Nutshell =
+_**This is currently a draft in progress! **_
 
-= Intro =
+# Intro
 
-Happy [https://en.wikipedia.org/wiki/Women's_History_Month Women's History Month] and happy [https://www.worldwaterday.org/ World Water Day]! 
+During this [complex](https://www.cdc.gov/coronavirus/2019-nCoV/index.html) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in peeragogy wish you to be healthy.
 
-All of us involved with peeragogy wish you to be healthy in this [https://www.who.int/emergencies/diseases/novel-coronavirus-2019 complex time], dear reader.
 
-As you may already know dear reader purpose of this wrap is to answer what did we do in last month in Feb? To start and answer that we're going to use a [https://twitter.com/Danoff/status/1234639456986128384 PAR]!
+on a otherwise lovely March 22nd in Chicago I wish you a Happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month) and happy [World Water Day](https://www.worldwaterday.org/)!
+
+As you may already know dear reader the purpose of this wrap is to answer what did we do in in Feb? To start and answer that we're going to use a [https://twitter.com/Danoff/status/1234639456986128384 PAR]!
 
 == Peeragogical Action Review ==
 
@@ -50,6 +51,12 @@ We've been intrigued by the work of some projects launched this month:
 * The [https://coronavirustechhandbook.com/home Coronavirus Tech Handbook] "provides a space for technologists, civic organisations, public & private institutions, researchers and specialists of all kinds to collaborate on a rapid and sophisticated response to the coronavirus outbreak and subsequent impacts. It is a quickly evolving resource with thousands of active expert contributors." There are details about how to help on their [https://coronavirustechhandbook.com/librarians Librarians] page and you can join their [https://chat.whatsapp.com/Ijf1HiOWNph7UDiNI5bL0n WhatsApp chat]
 
 * [https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR3ywrKd5wrzlPKD-mWkWLCyKO98zq_8OrxsQubX87euWLSscfdTxpsWV_8#heading=h.6rcgzhjv3lfe Open Source COVID19 Medical Supplies] is crowdsourcing designs for physical tools people can use to fight the virus. There is lots of discussion and dynamic information on their [https://www.facebook.com/groups/670932227050506/ Facebook group]
+
+* https://github.com/eleanormurray/COVID_19 
+Cartoon infographics to help people understand what they can do to stay safe & healthy during the COVID19 pandemic
+
+* https://en.wikiversity.org/wiki/COVID-19 Wikiversity
+* https://en.wikipedia.org/wiki/COVID-19
 
 == In-progress Documents open for edits ==
 
