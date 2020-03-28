@@ -1,4 +1,4 @@
-This is where we will organize materials for the e-zine with monthly [wraps of our work](https://peeragogy.github.io/pattern-wrapper.html).
+This is where we will organize materials for the [e-zine](https://www.merriam-webster.com/dictionary/e-zine) with monthly [wraps of our work](https://peeragogy.github.io/pattern-wrapper.html).
 
 # Currently Writing
 
