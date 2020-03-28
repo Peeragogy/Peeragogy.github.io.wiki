@@ -2,28 +2,30 @@ _**This is currently a draft in progress! **_
 
 # Intro
 
-During this [complex](https://www.cdc.gov/coronavirus/2019-nCoV/index.html) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in peeragogy wish you to be healthy.
+During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) wish you and your families to be healthy.
+
+From my desk in Chicago this March 30thI wish you a Happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month) and happy [World Water Day](https://www.worldwaterday.org/), dear reader!
+z
+For our second e-zine issue of the decade, we're going to summarize what we did last month in February 2020. To start and answer that we're going to use a [https://twitter.com/Danoff/status/1234639456986128384 PAR]!
+
+## Peeragogical Action Review
+
+- Review the intention: what do we expect to learn or make together?
+    - Learn how to do an online course by conducting an online course
+    - Make progress on Version 4 of the handbook
+- Establish what is happening: what and how are we learning?
+    - Progress on both!
+    - What are some different perspectives on what’s happening?
+    - The regular meeting times have been invaluable
+- What did we learn or change?
+    - Better how to run an online course 
+- What else should we change going forward?
+    - Keep improving how we learn and produce things collaboratively!
+
+# February Activities #
 
 
-on a otherwise lovely March 22nd in Chicago I wish you a Happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month) and happy [World Water Day](https://www.worldwaterday.org/)!
-
-As you may already know dear reader the purpose of this wrap is to answer what did we do in in Feb? To start and answer that we're going to use a [https://twitter.com/Danoff/status/1234639456986128384 PAR]!
-
-== Peeragogical Action Review ==
-
-# Review the intention: what do we expect to learn or make together?
-#* Learn how to do an online course by conducting an online course
-#* Make progress on Version 4 of the handbook
-# Establish what is happening: what and how are we learning?
-#* Progress on both!
-# What are some different perspectives on what’s happening?
-#* The regular meeting times have been invaluable
-# What did we learn or change?
-#* Better how to run an online course 
-# What else should we change going forward?
-
-= February Activities =
-
+As you may already know dear reader the purpose of this wrap is to answer what did we do in in Feb? 
 == Monday Editing Sessions ==
 
 * [https://groups.google.com/d/msg/peeragogy/ViPgY3ATw8g/_MyM0iTaBwAJ 24 Feb 2020]
