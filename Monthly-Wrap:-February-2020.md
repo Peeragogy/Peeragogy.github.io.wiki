@@ -33,7 +33,7 @@ To update you on what we've done since the [last issue](https://en.wikiversity.o
 
 ## Thursday Pilot Course Sessions
 
-[Pilot course syllabus and notes](https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view)
+We tried to follow the [syllabus](https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view) and you can see below how our learning adventure fared!
 
 ### Materials by Course Week
 
