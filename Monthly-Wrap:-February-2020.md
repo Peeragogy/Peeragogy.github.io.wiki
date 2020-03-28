@@ -57,13 +57,17 @@ The course kept going into March and we'll report on those lessons in our next i
 - Artitfacts [folder](https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT)
 - Original [proposal](https://docs.google.com/document/d/1h5O9SSEDeXYQSpiexZUDsiUVwqDgqE1lI4itp8qT6ko/edit#heading=h.5r5ujccq2ck4)
 
-## Also
+## Discussed in the Google Group
 
 - [Radical routes](https://groups.google.com/d/msg/peeragogy/8CJDZtPTPW0/u45aFfgAAgAJ)
 - [Tufte CSS](https://groups.google.com/d/msg/peeragogy/B7KbF5JL66s/N8pPnaGkBwAJ)
 - [explore Discord software tool](https://groups.google.com/d/msg/peeragogy/rbmbWnsQokU/VaXm0MjXBwAJ)
 - [hard startups](https://groups.google.com/d/msg/peeragogy/gKZhZtCpy5w/MTlKfTdCBwAJ)
 - "[running wikipedia, with katherine maher](https://groups.google.com/d/msg/peeragogy/CccQCoVbCbw/hoqiUVuoBgAJ)" video
+
+## [Mixtape](https://groupware-systems.org/mixtape/mixtape.php)
+
+- [LORN - ANVIL](https://www.youtube.com/watch?v=CqaAs_3azSs)
 
 # What're we doing this month
 
