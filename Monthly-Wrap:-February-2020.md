@@ -33,7 +33,7 @@ For our second e-zine (or [online magazine](https://en.wikipedia.org/wiki/Online
 
 ## Thursday Pilot Course Sessions
 
-- [Pilot course syllabus and notes](https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view)
+[Pilot course syllabus and notes](https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view)
 
 ### Materials by Course Week
 
