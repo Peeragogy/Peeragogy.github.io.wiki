@@ -10,26 +10,26 @@ For our second e-zine (or [online magazine](https://en.wikipedia.org/wiki/Online
 
 ## Peeragogical Action Review
 
-- Review the intention: what do we expect to learn or make together?
+1. Review the intention: what do we expect to learn or make together?
     - Learn how to do an online course by conducting an online course
     - Make progress on Version 4 of the handbook
-- Establish what is happening: what and how are we learning?
+2. Establish what is happening: what and how are we learning?
     - Progress on both!
     - What are some different perspectives on what’s happening?
     - The regular meeting times have been invaluable
-- What did we learn or change?
+3. What did we learn or change?
     - Better how to run an online course 
-- What else should we change going forward?
+4. What else should we change going forward?
     - Keep improving how we learn and produce things collaboratively!
 
 # So what did we do in in Feb? #
 
 ## Monday Editing Sessions 
 
-- [24 Feb 2020](https://groups.google.com/d/msg/peeragogy/ViPgY3ATw8g/_MyM0iTaBwAJ)
-- [17 Feb](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monday,-February-17-2020-Wrap)
-- [3 Feb](https://groups.google.com/d/msg/peeragogy/nN9gJAvMPSY/1HyTjHT_AQAJ)
-- [27 Jan](https://groups.google.com/d/msg/peeragogy/qI8fiATZS-A/Uxe-KWAMEwAJ)
+1. [27 Jan](https://groups.google.com/d/msg/peeragogy/qI8fiATZS-A/Uxe-KWAMEwAJ)
+2. [3 Feb](https://groups.google.com/d/msg/peeragogy/nN9gJAvMPSY/1HyTjHT_AQAJ)
+3. [17 Feb](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monday,-February-17-2020-Wrap)
+4. [24 Feb](https://groups.google.com/d/msg/peeragogy/ViPgY3ATw8g/_MyM0iTaBwAJ)
 
 ## Thursday Pilot Course Sessions
 
@@ -37,12 +37,20 @@ For our second e-zine (or [online magazine](https://en.wikipedia.org/wiki/Online
 
 ### Materials by Course Week
 
-1. 23 Jan - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing) - [Notes](https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w/edit?ts=5e29c594)
-2. 30 Jan - [Video](https://drive.google.com/file/d/1Mz8wkMTz5ePUXLtKW10pax3iwKlkHHbd/view?usp=sharing)
-3. 06 Feb - [Video](https://drive.google.com/file/d/1dfV7myP8LmFLDG3XR4C6bBaGttMms9_E/view?usp=sharing)
-4. 13 Feb - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
+1. 23 Jan 
+    - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
+    - [Notes](https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w/edit?ts=5e29c594)
+2. 30 Jan 
+    - [Video](https://drive.google.com/file/d/1Mz8wkMTz5ePUXLtKW10pax3iwKlkHHbd/view?usp=sharing)
+3. 06 Feb 
+    - [Video](https://drive.google.com/file/d/1dfV7myP8LmFLDG3XR4C6bBaGttMms9_E/view?usp=sharing)
+    - Chris' [Presentation](https://pasteapp.com/p/13VKRXEmvrR?view=kb2YkNGfKIX)
+4. 13 Feb 
+    - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
 5. 20 Feb
 6. 27 Feb
+
+The course kept going into March and we'll report on those lessons in our next issue.
 
 ### More 
 
