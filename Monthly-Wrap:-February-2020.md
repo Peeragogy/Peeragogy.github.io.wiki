@@ -37,17 +37,16 @@ For our second e-zine (or [online magazine](https://en.wikipedia.org/wiki/Online
 
 ### Materials by Course Week
 
-1. 23 Jan [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
-2. 30 Jan [Video](https://drive.google.com/file/d/1Mz8wkMTz5ePUXLtKW10pax3iwKlkHHbd/view?usp=sharing)
-3. 06 Feb [Video](https://drive.google.com/file/d/1dfV7myP8LmFLDG3XR4C6bBaGttMms9_E/view?usp=sharing)
-4. 13 Feb [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
+1. 23 Jan - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing) - [Notes](https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w/edit?ts=5e29c594)
+2. 30 Jan - [Video](https://drive.google.com/file/d/1Mz8wkMTz5ePUXLtKW10pax3iwKlkHHbd/view?usp=sharing)
+3. 06 Feb - [Video](https://drive.google.com/file/d/1dfV7myP8LmFLDG3XR4C6bBaGttMms9_E/view?usp=sharing)
+4. 13 Feb - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
 5. 20 Feb
 6. 27 Feb
 
 ### More 
 
-- Additional [course notes](https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w/edit?ts=5e29c594)
-- Meeting aritfacts on [Google Drive](https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT)
+- Course aritfacts [folder](https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT)
 
 
 ## Also
