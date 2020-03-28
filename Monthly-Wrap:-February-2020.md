@@ -2,11 +2,9 @@ _**This is currently a draft in progress! **_
 
 # Intro
 
-During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) wish you and your families to be healthy.
+During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) wish you and your families to be healthy, dear reader. We also would like to express our heartfelt thanks to all those medical professinoals risksing their lives to save us and fight this virus. We also wish all the Doctor's out there a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
 
-From my desk in Chicago this March 30thI wish you a Happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month) and happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day), dear reader!
-
-For our second e-zine (or [online magazine](https://en.wikipedia.org/wiki/Online_magazine)) issue of the decade, we're going to summarize what we did last month in February 2020. To start and answer that we're going to use a [PAR](https://twitter.com/Danoff/status/1234639456986128384)!
+For our second monthly [e-zine](https://en.wikipedia.org/wiki/Online_magazine)) issue of the decade, we're going to summarize what we did in February 2020. To start and answer that we're going to use a [PAR](https://twitter.com/Danoff/status/1234639456986128384)!
 
 ## Peeragogical Action Review
 
