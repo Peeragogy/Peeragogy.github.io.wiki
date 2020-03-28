@@ -2,25 +2,27 @@ _**This is currently a draft in progress! **_
 
 # Intro
 
-During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) hope you and your families are healthy, dear reader. We also would like to express our heartfelt thanks to all those [healthcare professionals](https://www.cdc.gov/coronavirus/2019-nCoV/hcp/index.html) risking their lives to save us and fight this virus. We also wish all the [Doctor's](https://www.doctorswithoutborders.org/facts-and-figures-about-coronavirus-disease-outbreak-covid-19) out there a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
+CHICAGO - 30 March 2020 - During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) hope you and your families are healthy, dear reader. We also would like to express our heartfelt thanks to all those [healthcare professionals](https://www.cdc.gov/coronavirus/2019-nCoV/hcp/index.html) risking their lives to save us and fight this virus. We also wish all the [Doctors](https://www.doctorswithoutborders.org/facts-and-figures-about-coronavirus-disease-outbreak-covid-19) out there a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
 
-For our second monthly [e-zine](https://en.wikipedia.org/wiki/Online_magazine)) issue of the decade, we're going to summarize what we did in February 2020. To start and answer that we're going to use a [PAR](https://twitter.com/Danoff/status/1234639456986128384)!
+For our second monthly [e-zine](https://en.wikipedia.org/wiki/Online_magazine)) issue of the decade, we're going to summarize what we did in February 2020. To start and answer that we're going to drink our own champagne and use a Peeragogical Action Review, or PAR.
 
 ## Peeragogical Action Review
 
 1. Review the intention: what do we expect to learn or make together?
     - Learn how to do an online course by conducting an online course
     - Make progress on Version 4 of the handbook
+    - Present a [poster](https://twitter.com/Danoff/status/1234639456986128384)
 2. Establish what is happening: what and how are we learning?
     - Progress on both!
     - What are some different perspectives on what’s happening?
     - The regular meeting times have been invaluable
 3. What did we learn or change?
-    - Better how to run an online course 
+    - Better how to run an online course
+    - 
 4. What else should we change going forward?
     - Keep improving how we learn and produce things collaboratively!
 
-# So what did we do in in Feb? #
+# So what did we do in in Feb?
 
 ## Monday Editing Sessions 
 
@@ -52,8 +54,8 @@ The course kept going into March and we'll report on those lessons in our next i
 
 ### More 
 
-- Course aritfacts [folder](https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT)
-
+- Artitfacts [folder](https://drive.google.com/drive/folders/1Wp9rwUnJhTJhi0eIMR8LVW-2NOpJYliT)
+- Original [proposal](https://docs.google.com/document/d/1h5O9SSEDeXYQSpiexZUDsiUVwqDgqE1lI4itp8qT6ko/edit#heading=h.5r5ujccq2ck4)
 
 ## Also
 
@@ -84,6 +86,7 @@ Please edit, comment on, and/or read these drafts below!
 - [Peeragogy Project Handbook Version 4 Manuscript - Roadmap](https://docs.google.com/document/d/1v2TxWlYKqXuD2USl1Sb1OzCknZzTHjli1QCn7RrAQek/edit?usp=sharing) guiding us towards finishing the newest version
 - Latest [iterations of Peeragogy Handbook Version 4](https://floobits.com/Peeragogy/Handbook/file/action.md:10)
 - [Peeragogy Starter Pack](https://docs.google.com/document/d/1w2JZhpkrYYKknpJSSJgz23PPYxI31Cu1eWvw8I9ZraM/edit?usp=sharing) was originally for Public Domain Day 2020. It is meant to help you learn more about how to use peeragogy in your own work, and how to participate in our project.
-- [Transparent Copy of Peeragogy.edu Greatest Flops Remixed](https://docs.google.com/document/d/1IjBxK1lhgbnW03dJB75_V6XlUnlkW3SC2QtY0KM7ksw/edit) paper we're planning to submit to [Call for Papers for a Special Issue from the 3rd International Conference on Anticipation](https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation)
+- We're planning to submit a paper to the [Call for Papers for a Special Issue from the 3rd International Conference on Anticipation](https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation) currently titled WT: Greating Flops Remixed 10 years working on “The Project”
+    - Read the [PDF of theMarch 24th](http://metameso.org/~joe/docs/flops-24-march.pdf) draft
+    - Edit the [Latest](https://floobits.com/Peeragogy/Handbook/file/flops.org:1) draft
     - Back in October we presented [A fictional peeragogical anticipatory learning exploration](http://anticipationconference.org/wp-content/uploads/2019/10/Anticipation_2019_paper_113.pdf) at the [Anticipation Conference](http://anticipationconference.org/programme/)
-- [Peeragogical Innovations](https://docs.google.com/document/d/1h5O9SSEDeXYQSpiexZUDsiUVwqDgqE1lI4itp8qT6ko/edit#heading=h.5r5ujccq2ck4) course proposal
