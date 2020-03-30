@@ -1,19 +1,21 @@
+# Peeragogy Monthly Wrap: 2020-02
+
 _**This is currently a draft in progress! **_
 
-# Intro
+## Intro
 
-CHICAGO - 30 March 2020 - During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](www.peeragogy.org) hope you and your families are healthy, dear reader. We also would like to express our heartfelt thanks to every  [healthcare professional](https://www.cdc.gov/coronavirus/2019-nCoV/hcp/index.html) out there. They're risking their lives to save us and fight [COVID-19](https://en.wikipedia.org/wiki/COVID-19). Additionally we wish [Doctors](https://www.doctorswithoutborders.org/facts-and-figures-about-coronavirus-disease-outbreak-covid-19) a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
+CHICAGO - 30 March 2020 - During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](http://www.peeragogy.org) hope you and your families are healthy, dear reader. We also would like to express our heartfelt thanks to every  [healthcare professional](https://www.cdc.gov/coronavirus/2019-nCoV/hcp/index.html) out there. They're risking their lives to save us and fight [COVID-19](https://en.wikipedia.org/wiki/COVID-19). Additionally we wish [Doctors](https://www.doctorswithoutborders.org/facts-and-figures-about-coronavirus-disease-outbreak-covid-19) a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
 
 To update you on what we've done since the [last issue](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff/Peeragogy_Monthly_Wrap_-_January_2020) of our [e-zine](https://en.wikipedia.org/wiki/Online_magazine) we're going to [eat our own cooking](https://en.wikipedia.org/wiki/Eating_your_own_dog_food#Alternative_terms) and use a Peeragogical Action Review, or PAR, to summarize what we did in February 2020.
 
-## Peeragogical Action Review
+### Peeragogical Action Review
 
 1. Review the intention: what do we expect to learn or make together?
     - Learn how to do an online course by conducting an online course
     - Make progress on Version 4 of the handbook
     - Present a [poster](https://twitter.com/Danoff/status/1234639456986128384)
 
-[![Peeragogy Poster Presented at the UIC College of Education 11th Annual Research Day](http://www.danoff.org/peeragogy-poster-feb-2020.jpeg)](https://twitter.com/Danoff/status/1234639456986128384)
+![Peeragogy Poster Presented at the UIC College of Education 11th Annual Research Day](http://www.danoff.org/peeragogy-poster-feb-2020.jpeg)
 
 You can [download a PDF version of the poster here](http://www.danoff.org/Action-and-Change-in-Peer-Learning-UIC-Research-Day-Feb-2020.pdf) if you'd like! :)
 
@@ -29,11 +31,11 @@ You can [download a PDF version of the poster here](http://www.danoff.org/Action
 5. What else should we change going forward?
     - Keep improving how we learn and produce things collaboratively!
 
-# So what did we do in in Feb?
+## So what did we do in in Feb?
 
 Our work in February was divided into two main efforts: handbook edits and the peeragogy pilot course.
 
-## Monday Editing Sessions
+### Monday Editing Sessions
 
 We did a nice job of writing up [wraps](https://peeragogy.github.io/pattern-wrapper.html) each week of our work that you can read below!
 
@@ -42,11 +44,11 @@ We did a nice job of writing up [wraps](https://peeragogy.github.io/pattern-wrap
 3. [17 Feb](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monday,-February-17-2020-Wrap)
 4. [24 Feb](https://groups.google.com/d/msg/peeragogy/ViPgY3ATw8g/_MyM0iTaBwAJ)
 
-## Thursday Pilot Course Sessions
+### Thursday Pilot Course Sessions
 
 We adapted the original [proposal](https://docs.google.com/document/d/1h5O9SSEDeXYQSpiexZUDsiUVwqDgqE1lI4itp8qT6ko/edit#heading=h.5r5ujccq2ck4) Joe made for running the course at a university into one we could run online on our own. We tried to follow the updated [syllabus](https://hackmd.io/zEY9rv5QR3O9JFl4jVCYFw?view) and you can see below how our learning adventure fared!
 
-### Materials by Course Week
+#### Materials by Course Week
 
 1. 23 Jan 
     - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-/view?usp=sharing)
@@ -65,7 +67,7 @@ We adapted the original [proposal](https://docs.google.com/document/d/1h5O9SSEDe
 
 The course kept going into March and we'll report on those lessons in our next issue.
 
-## Discussed in the Google Group
+### Discussed in the Google Group
 
 We also had some exciting discussions in our email discussion group! Please [join us](https://groups.google.com/forum/#!forum/peeragogy).
 
@@ -75,13 +77,13 @@ We also had some exciting discussions in our email discussion group! Please [joi
 - [hard startups](https://groups.google.com/d/msg/peeragogy/gKZhZtCpy5w/MTlKfTdCBwAJ)
 - "[running wikipedia, with katherine maher](https://groups.google.com/d/msg/peeragogy/CccQCoVbCbw/hoqiUVuoBgAJ)" video
 
-## [Mixtape](https://groupware-systems.org/mixtape/mixtape.php)
+### Mixtape
 
 - [LORN - ANVIL](https://www.youtube.com/watch?v=CqaAs_3azSs)
 
-# What're we doing this month
+## What're we doing this month
 
-## Watching and reading
+### Watching and reading
 
 We've been intrigued by the work of some innovative, impressive projects launched this month!
 
@@ -92,7 +94,7 @@ We've been intrigued by the work of some innovative, impressive projects launche
 - Cartoon infographics from [Elanor Murray and team](https://github.com/eleanormurray/COVID_19) to help people understand what they can do to stay safe & healthy during the COVID19 pandemic
 - Educational resources [on Wikiversity](https://en.wikiversity.org/wiki/COVID-19)
 
-## In-progress Documents open for edits
+### In-progress Documents open for edits
 
 Please edit, comment on, and/or read these drafts below! 
 
