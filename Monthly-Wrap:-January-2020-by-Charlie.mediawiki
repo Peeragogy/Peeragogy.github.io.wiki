@@ -1,12 +1,9 @@
+== Peeragogy Monthly Wrap: 2020-01 ==
+
 Official version [
 https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff/Peeragogy_Monthly_Wrap_-_January_2020 published on Wikiversity].
 
-
-<hr/>
-
-{{Notes}}
-
-On this beautiful, sunny February 29th in Chicago I wish you both a happy [[w:Black History Month|Black History Month]] and happy [[w:leap day|leap day]], dear reader! Welcome to our first [[w:online magazine|e-zine]] issue of the decade!! Since we last [[User:Charles Jeffrey Danoff/Peeragogy Spring 2019 Meeting Notes|published a wrap]] we've found some ways to keep ourselves busy! :-)
+On this beautiful, sunny February 29th in Chicago I wish you both a happy [[w:Black History Month|Black History Month]] and happy [[w:leap day|l:u!ulH_CMKsOrO?iW67mMuXxeap day]], dear reader! Welcome to our first [[w:online magazine|e-zine]] issue of the decade!! Since we last [[User:Charles Jeffrey Danoff/Peeragogy Spring 2019 Meeting Notes|published a wrap]] we've found some ways to keep ourselves busy! :-)
 
 Late last year a longtime peeragogue, [https://twitter.com/RolandLegrand Roland], led a [https://github.com/Peeragogy/ReadingGroup reading group] with the [http://metameso.org/~joe/docs/peeragogy-3-0-ebook.pdf third edition] of the Handbook as a text. They posted eight videos, plus left dozens of helpful comments and suggestions we can incorporate into the fourth edition! You can watch the videos on YouTube at the links below:
 
@@ -36,13 +33,10 @@ To close out with rhythm, please treat your ears to these two tracks which made 
 * [https://m.youtube.com/watch?v=3lPrV8t2m0A Andy Fox featuring Laura: Fly Away]
 * [https://www.youtube.com/watch?v=pPD8Ja64mRU The Knife: Heartbeats]
 
-== Licensing of this Resource ==
+=== Licensing of this Resource ===
 
-{{PD-self |author=[[User:Charles Jeffrey Danoff|Charlie Danoff]]}}
-{{Cc-zero}}
+This work has been released into the [https://en.wikipedia.org/wiki/Public_domain public domain] by its author, [https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff Charlie Danoff]. This applies worldwide. In some countries this may not be legally possible; if so: [https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff Charlie Danoff] grants anyone the right to use this work '''for any purpose''', without any conditions, unless such conditions are required by law.
 
-{| style="color:#000000; border:solid 1px #A8A8A8; padding:0.5em; margin:0.5em 0; background-color:#FFFFFF;font-size:95%; vertical-align:middle;"
-| style="padding:1em;width: 40px" | [[Image:PD-icon.svg|40px|link=|PD]]
-| {{#if:{{{text|}}}|{{{text}}}|'''Important note:'''The text above shares a common purpose with [http://peeragogy.org Peeragogy Handbook] and has been given a [http://creativecommons.org/publicdomain/zero/1.0/ Creative Commons Zero Public Domain Dedication]. To keep the handbooks in different languages consistent, when you edit this page, you agree to release your contribution into the [[w:en:Public_domain|public domain]]. If you don't want this or can't do this due to license restrictions, please don't edit.}}
-| style="padding:1em;width: 40px" | [[Image:PD-icon.svg|40px|link=|PD]]
-|}
+This file is licensed under the [https://en.wikipedia.org/wiki/Creative_Commons Creative Commons] [https://creativecommons.org/publicdomain/zero/1.0 CC0 1.0 Universal] waiver. The author of this work has dedicated it to the public by waiving all of his or her rights to the work under copyright law and all related or neighboring legal rights he or she had in the work, to the extend allowable by law. [https://creativecommons.org/publicdomain/zero/1.0/legalcode Legal Code]
+
+'''Important note''': The text above shares a common purpose with [http://peeragogy.org Peeragogy Handbook] and has been given a [https://creativecommons.org/publicdomain/zero/1.0 Creative Commons Zero Public Domain Dedication]. To keep the handbooks in different languages consistent, when you edit this page, you agree to release your contribution into the [https://en.wikipedia.org/wiki/Public_domain public domain]. If you don't want this or can't do this due to license restrictions, please don't edit.
