@@ -1,7 +1,5 @@
 # Peeragogy Monthly Wrap: 2020-02
 
-_**This is currently a draft in progress! **_
-
 ## Intro
 
 CHICAGO - 30 March 2020 - During this [complex](https://www.un.org/en/coronavirus) time [us humans are navigating](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) all of us involved in [peeragogy](http://www.peeragogy.org) hope you and your families are healthy, dear reader. We also would like to express our heartfelt thanks to every  [healthcare professional](https://www.cdc.gov/coronavirus/2019-nCoV/hcp/index.html) out there. They're risking their lives to save us and fight [COVID-19](https://en.wikipedia.org/wiki/COVID-19). Additionally we wish [Doctors](https://www.doctorswithoutborders.org/facts-and-figures-about-coronavirus-disease-outbreak-covid-19) a happy [National Doctor's Day](https://en.wikipedia.org/wiki/National_Doctors%27_Day) today and everyone a happy [Women's History Month](https://en.wikipedia.org/wiki/Women's_History_Month)!
