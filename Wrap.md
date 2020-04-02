@@ -11,7 +11,10 @@ For this month and going forward we're planning to publish the official one here
 
 ## Published versions
 
-The last three were published on Wikiversity
+- [2020 February](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-February-2020)
+   - Download EPUB and PDF versions from [this post in our Google Group](https://groups.google.com/d/msg/peeragogy/uGCY0l8FzdY/_q2SDMV4AwAJ)
+
+The three before that were published on Wikiversity
 * [2020 January](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff/Peeragogy_Monthly_Wrap_-_January_2020)
 * [2019 Spring](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff/Peeragogy_Spring_2019_Meeting_Notes)
 * [2018 Holidaze](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff/Peeragogy_2018_Holidaze_Meeting_Notes)
