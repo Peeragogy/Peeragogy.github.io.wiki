@@ -77,7 +77,7 @@ We also had some exciting discussions in our email discussion group! Please [joi
 
 ### Mixtape
 
-- [LORN - ANVIL](https://www.youtube.com/watch?v=CqaAs_3azSs)
+1. [LORN - ANVIL](https://www.youtube.com/watch?v=CqaAs_3azSs)
 
 ## What’re we doing this month
 
