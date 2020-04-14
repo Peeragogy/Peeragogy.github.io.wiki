@@ -24,7 +24,7 @@ You can [download a PDF version of the poster here](http://www.danoff.org/Action
     - The regular meeting times we [found in January](https://groups.google.com/forum/#!topic/peeragogy/OB_x-avUBcs) have been invaluable in terms of keeping us moving and giving our work a [heartbeat](https://peeragogy.github.io/pattern-heartbeat.html)
     - Like a [television show pilot](https://en.wikipedia.org/wiki/Television_pilot) the course still has some kinks to work out, but it is looking very promising for the future
 4. What did we learn or change?
-    - Running an online online course on peeragogy is fun
+    - Running an online course on peeragogy is fun
     - [Floobits](https://floobits.com) is a nice online tool for editing the handbook that connects directly to GitHub, although it is not the most user friendly for everyone
 5. What else should we change going forward?
     - Keep improving how we learn and produce things collaboratively!
