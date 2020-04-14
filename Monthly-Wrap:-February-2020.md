@@ -29,7 +29,7 @@ You can [download a PDF version of the poster here](http://www.danoff.org/Action
 5. What else should we change going forward?
     - Keep improving how we learn and produce things collaboratively!
 
-## So what did we do in in Feb?
+## So what did we do in Feb?
 
 Our work in February was divided into two main efforts: handbook edits and the peeragogy pilot course.
 
