@@ -1,4 +1,4 @@
-# Peeragogy Monthly Wrap: 2018-01
+# Peeragogy Monthly Wrap: 2018-12
 
 Late last month some peers and I had a “Holidaze” peeragogy meeting. As you may already know, peeragogy is “[active learning together with others](https://hillside.net/plop/2015/papers/panthers/19.pdf)”, put another way it’s a term to describe “[what people use to produce and apply knowledge together](https://peeragogy.github.io/introduction.html)”. After checking-in on our various life happenings we chatted educational ideas, looked into the past on what we’ve done, and peered into the 2019 future: defining goals for beginning of this year.
 
@@ -14,7 +14,7 @@ We also touched on [Ishikawa](https://en.wikipedia.org/wiki/Ishikawa_diagram) (o
 
 ![Thirty-five rowers on a long racing pirogue in Laos](https://upload.wikimedia.org/wikipedia/commons/c/c8/Thirty-five_rowers_on_a_long_racing_pirogue_in_Laos.jpg)
 
-Discussing how rowers build up muscles slowly over time then how eventually those small improvements compound together into drastic changes in rowing ability, we decided to start rebuilding our peeragogical muscles. We remember how strong we became in past years putting out 3 editions of the handbook (3rd Ed. in [HTML](https://peeragogy.github.io), [PDF](http://metameso.org/~joe/docs/peeragogy-3-0-ebook.pdf), and [print](https://www.amazon.com/Peeragogy-Handbook-V-No-Longer-Missing-Production/dp/0996097511)) and to start on the path back to that writing strength our [first quarter](https://en.wikipedia.org/wiki/Calendar_year#Quarters) goals are for each peer to:
+Discussing how rowers build up muscles slowly over time then how eventually those small improvements compound together into drastic changes in rowing ability, we decided to start rebuilding our peeragogical muscles. We remember how strong we became in past years putting out 3 editions of the handbook (3rd Ed. in [HTML](https://peeragogy.github.io), [PDF](http://metameso.org/%7Ejoe/docs/peeragogy-3-0-ebook.pdf), and [print](https://www.amazon.com/Peeragogy-Handbook-V-No-Longer-Missing-Production/dp/0996097511)) and to start on the path back to that writing strength our [first quarter](https://en.wikipedia.org/wiki/Calendar_year#Quarters) goals are for each peer to:
 
 * Write a blog post (no more than three paragraphs) on a learning topic they find interesting and relate it to peeragogy,
   * And/or if you don’t have time to write, you can proofread,
