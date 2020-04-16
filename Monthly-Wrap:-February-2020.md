@@ -49,7 +49,7 @@ We adapted the original [proposal](https://docs.google.com/document/d/1h5O9SSEDe
 #### Materials by Course Week
 
 1. 23 Jan 
-    - [Video](https://drive.google.com/file/d/1th2oBpkNg2rtvZJGxVY5shuEVjE6Mm1-)
+    - [Video](https://drive.google.com/file/d/16rTXPrh67m3bSCdzTMsndpDLw55ximf-/view?usp=sharing)
     - [Notes](https://docs.google.com/document/d/1CXi1kYt2Bq_swQh9cAT0rndGmF0ENJ4XbFxz9_oNS5w)
 2. 30 Jan 
     - [Video](https://drive.google.com/file/d/1Mz8wkMTz5ePUXLtKW10pax3iwKlkHHbd)
