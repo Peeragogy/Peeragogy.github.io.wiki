@@ -99,7 +99,7 @@ Please edit, comment on, and/or read these drafts below!
 - [Peeragogy Project Handbook Version 4 Manuscript - Roadmap](https://docs.google.com/document/d/1v2TxWlYKqXuD2USl1Sb1OzCknZzTHjli1QCn7RrAQek) guiding us towards finishing the newest version
 - Latest [iterations of Peeragogy Handbook Version 4](https://floobits.com/Peeragogy/Handbook/file/action.md)
 - [Peeragogy Starter Pack](https://docs.google.com/document/d/1w2JZhpkrYYKknpJSSJgz23PPYxI31Cu1eWvw8I9ZraM) was originally for Public Domain Day 2020. It is meant to help you learn more about how to use peeragogy in your own work, and how to participate in our project.
-- We’re planning to submit a paper to the [Call for Papers for a Special Issue from the 3rd International Conference on Anticipation](https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation) currently titled “WT: Greatest Flops Remixed – 10 years working on ‘The Project’”
+- We’re planning to submit a paper to the “[Call for Papers for a Special Issue from the 3rd International Conference on Anticipation](https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation)” currently titled “WT: Greatest Flops Remixed – 10 years working on ‘The Project’”
     - Read the [PDF of the March 24th](http://metameso.org/%7Ejoe/docs/flops-24-march.pdf) draft
     - Edit the [latest](https://floobits.com/Peeragogy/Handbook/file/flops.org) draft
     - Back in October we presented “[A fictional peeragogical anticipatory learning exploration](http://anticipationconference.org/wp-content/uploads/2019/10/Anticipation_2019_paper_113.pdf)” at the [Anticipation Conference](http://anticipationconference.org/programme/)
