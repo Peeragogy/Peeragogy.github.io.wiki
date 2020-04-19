@@ -11,6 +11,38 @@ With the vernal equinox behind us, those of us in the peeragogy project would li
 
 ## Course
 - March 5th [Video](https://drive.google.com/file/d/1W1MaE6xnMUktHmQ4PHcfMwk8Vsex6mt7/view?usp=sharing)
+
+### Peeragogical Action Review
+
+1. Review the intention: what do we expect to learn or make together?
+
+We wanted to keep learning peeragogy as part of the course
+
+Wanted to work on paper
+
+2. Establish what is happening: what and how are we learning?
+
+We talked about the paper, our successes and failures and causal layered analysis
+Took lots of good notes on the Google doc
+
+3. What are some different perspectives on what’s happening?
+
+I felt like it was a productive session!
+
+4. What did we learn or change?
+
+Changed the paper
+Learned about CLA
+
+5. What else should we change going forward?
+
+Incorporate all the comments and ideas into the next version of the paper
+
+Also some of us need to do our homework before the next class on Thursday the 12th (including me!)
+Feel free to make your own edits
+:)
+At some point should we move this to the hack pad with the other course PARs?
+
 - March 12th
 - March 19th
 - March 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
