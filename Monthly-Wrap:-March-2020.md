@@ -180,11 +180,23 @@ https://link.springer.com/article/10.1007/BF02905306
 https://www.researchgate.net/publication/225459686_The_Search_for_Meaningful_Reform_A_Third-Wave_Educational_System_38/link/02e7e5380ab6b103b4000000/download
 
 - 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
-    - 27th [Wrap of the pilot course](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) by Joe Yesterday we concluded the (first) Peeragogy Innovations Pilot course.
+- 27th [Wrap of the pilot course](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) by Joe Yesterday we concluded the (first) Peeragogy Innovations Pilot course.
     - Although Tufts Experimental College didn't accept the full course for presentation Autumn 2020, I think it's safe to say that our online community got a lot out of the small-scale pilot. We relaxed all kinds of requirements from the course syllabus. Instead of keeping a diligent schedule of readings and discussions, most people read and shared just a bit for their turn.  The basic idea to have everyone do their own readings and focus the course time on sharing what we each learned seems to have worked very well.
     - Instead of challenging collaborative projects in the community, we had some small-scale adventures together.  A particular highlight was the screening and discussion of a short film "The Crossing" about trafficking and modern day slavery.  In this session we got to know folks involved with the Co-op University and Johnathan Worth of Think HubBub who facilitated the screening.  Thanks to Chris Meadows for setting this up!
     - I had hoped that the seminar-style Thursday sessions would proceed in tandem with hands on collaborative writing sessions to improve the Handbook.  That too was more fitful than disciplined, but we did often meet on Mondays to check in about Handbook progress.  My next goal here is to convert the book to a Tufte layout.  We also made progress on a paper for Futures; work continues there.  Many TODO items remain for the Handbook, going back (at least) to Roland's reading group, which inspired the Pilot Course.
     - As an endorsement of the basic Peeragogical Innovations course model, Charlie and Charlotte are intending to meet next week to discuss Pilot 2!  That meeting will take place on Thursday April 2.  Note that the timezone differences will reset then, details for the meeting will be announced closer to the date.
+
+### Additional activities
+
+- Thinking about [crowdsourced responses to COVID-19](https://groups.google.com/d/msg/peeragogy/yj-bM5byNgk/gOlQ4QlWBAAJ) and approaches to the [challenge we face](https://groups.google.com/d/msg/peeragogy/cTsYe_9fqxY/cl_4BOVAAQAJ)
+- Checking out 
+ - A [new podcast](https://groups.google.com/d/msg/peeragogy/zohA5-t_LJc/y2zT5XrJAgAJ) from the [Co-operative College](https://www.co-op.ac.uk/), a distinctly peeragogical endeavor
+ - New tools: for [workshops](https://groups.google.com/d/msg/peeragogy/VcJkcuPafFo/vowO6P1rIwAJ), [converting docs to markdown](https://groups.google.com/d/msg/peeragogy/wVkD4eKOxI8/e1YYo8ZsIwAJ), [organizing notes](https://groups.google.com/d/msg/peeragogy/_WrT-VnSDP8/nGyRFLPhAAAJ), [whiteboarding](https://groups.google.com/d/msg/peeragogy/peZrWlkaO6A/LpWe16Z8IwAJ), 
+- Looking for [help with our technical work](https://groups.google.com/d/msg/peeragogy/-AMCuGYyn1c/KMyW2YGiCAAJ) that is mostly done on GitHub
+- Feedback from the Experimental College about Joe's [Course Proposal for Fall 2020](https://groups.google.com/d/msg/peeragogy/bJIn_pyTTik/NiRIIbCYCAAJ)
+- We've been thinking a lot about futures, and [Joe found another opportunity for us to submit a paper](https://groups.google.com/d/msg/peeragogy/1T1b4VPwBO4/zgKxEgalCAAJ)
+- What can we learn from Jimmy Wales about how he [Wikipeida was built](https://groups.google.com/d/msg/peeragogy/G662u8avZ-M/bD1htD82CAAJ)
+
 
 ### Mixtape
 
