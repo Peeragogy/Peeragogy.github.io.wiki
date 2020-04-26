@@ -5,6 +5,8 @@
 
 With the vernal equinox behind us, those of us in the peeragogy project would like to wish you a happy spring, dear reader!
 
+With each passing day we are learning more about COVID-19 and how to approach its myriad challenges. Please stay well, dear reader. 
+
 ## What did we do in March?
 
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st
@@ -61,7 +63,6 @@ With the vernal equinox behind us, those of us in the peeragogy project would li
     - Return to Primavera paper and think about how we can apply it to the accelerator?
 - 20th
     - Joe presented about [Designing Social Systems in a Changing World](https://github.com/holtzermann17/banathy-report/blob/master/notes.org) and we discussed it
-#+TITLE: Report on "Designing Social Systems in a Changing World"
     - Images: http://metameso.org/~joe/pics/spiral.png
       * Sources
           - Main sources:
@@ -74,110 +75,52 @@ With the vernal equinox behind us, those of us in the peeragogy project would li
             - Dialogue as a collective means of design conversation
       * Summary
           - "First, the book aims at guiding the reader to understand what systems design is, how it works, why we need it. The second purpose is to develop an appreciation of the power we can gain by acquiring ever-unfolding competence in system design."
-      * Change
-
-"Before we engage in the design of our lives and our systems, we need to reflect on how we ourselves relate to change."
-
-- Reactive
-- Inactive
-- Preactive (ride the tide)
-- Interactive (shoot the rapids)
-
-"The future depends more 'on what we do between now and then than it does on what has happened until now.'"
-
-* Curtis 1982: stages of development
-
-(Cf. Ray and Joe's paper.)
-
-- STAGE ONE spanned over half a million years.
-  - (Consciousness, speech)
-- STAGE TWO emerged about ten thousand years ago.
-  - (Agriculture, writing)
-- STAGE THREE started five hundred years ago.
-  - (Science, Print)
-- "STAGE FOUR is our current evolutionary stage."
-  - (PEERAGOGY?,telecommunication)
-
-* Education and society
-
-"We can say that EDUCATION AND THE SOCIETY ARE IN A CO-EVOLUTIONARY RELATIONSHIP."
-
-"The education we offer reflects perceptions and practices based on the societal image of the industrial age."
-
-"On the other hand, when a new image leads socio-cultural evolution, it can exert -- as Polak (1973) called it -- a 'magnetic pull' toward the future."
-
-* Image
-
-"You see things as they are and ask: WHY? But I dream things that never were and ask: WHY NOT?" (George Bernard Shaw)
-
-"Staying within the frame of reference of the existing system and focusing on its problems hinders the RE-IMAGING of education."
-
-"rather than asking lots of questions about what is wrong with our existing system... we should dream of kinds of education that never were and make the dream come true by design."
-
-* DESIGN IS FUTURE CREATING AND NOT FUTURE GUESSING.
-
-"In education it means taking responsibility for designing systems ... that enable and empower future generations to direct their own lives and shape their own destiny."
-
-** Levels, Scope, Patterns of Interaction
-
-#+begin_src text
-Learning experience  Existing system            Information exchange
-Instruction          Issues in the environment  Cooperation         
-Administration       Community                  Coordination        
-Governance           Larger Society             Integration         
-#+end_src
-
-
-"The GOVERNANCE LEVEL is in focus when the purpose of education is indoctrination and enculturation. Top decision makers (in the government or in religious institutions) define policies and regulations, and mandate uniform curriculum and instruction."
-
-"INTEGRATION is the most intensive and the highest form of inter-organizational arrangement of creating systemic relationships. If integration were to be considered, the entity that we now call school might become a component of a community-wide system of learning and human development."
-
-* Example
-
-The image reflects focus on the learning-experience level with arrangements made in the environment of the learner by which the learner is enabled to fully realize his or her potential as an individual and as a participating and productive member of the society.
-
-* Vitruvius
-
-"The science of the architect depends upon many disciplines and various apprenticeships which are carried out in other arts," and "technology sets forth and explains things wrought in accordance with technical skills and methods."
-
-* Jumping Mouse
-
-The mouse left the well-known home ground and, encouraged by the frog, dared to jump high (transcending) and capture the image of the sacred mountains (envisioning). He then embarked on an arduous journey (the design journey), during which he had to give up his sight (leaving the past behind) in order to be guided to the top of the sacred mountain, where he became transformed into an eagle (the transformation phase of design).
-
- - https://people.bath.ac.uk/mnspwr/doc_theses_links/pdf/dt_gm_appendixc.pdf
-
-* Bridge's transition
-
-We have to let go of the old reality, the old setting, the old thinking.  The first step is "letting go," leaving behind and transcending. The second step is envisioning what should become... which happens in a "neutral zone" of creativity, renewal, and design.  Then comes the third step, the transition into the new reality (transformation by design).
-
-* Transition details
-
-- "Mark the endings"
-- "Treat the past with respect"
-- "Let people take a piece of the old way with them"
-- "Show how endings ensure continuity of what really matters"
-
-* Appendix 
-
-"This article describes a general approach and a specific strategy for effecting the needed structural changes, and, also describes some initial progress on implementing that strategy."
-
-The major structural aspects of our present system include:
-
-- group learning
-- constant rotation
-- time-based grade levels
-- isolation
-- administrative organization
-
-#+begin_src 
-Horse -> Railroad -> Airplane
-One room school house -> Industrial model of education -> ...
-#+end_src
-
-"Many solutions that are initially thought of as unworkable under current constraints, are in fact workable... much better results are achieved by initially thinking in the ideal."
-
-https://link.springer.com/article/10.1007/BF02905306
-https://www.researchgate.net/publication/225459686_The_Search_for_Meaningful_Reform_A_Third-Wave_Educational_System_38/link/02e7e5380ab6b103b4000000/download
+      * Change "Before we engage in the design of our lives and our systems, we need to reflect on how we ourselves relate to change."
+          - Reactive
+          - Inactive
+          - Preactive (ride the tide)
+          - Interactive (shoot the rapids)
+          - "The future depends more 'on what we do between now and then than it does on what has happened until now.'"
+      * Curtis 1982: stages of development (Cf. Ray and Joe's paper.)
+    - STAGE ONE spanned over half a million years. (Consciousness, speech)
+    - STAGE TWO emerged about ten thousand years ago. (Agriculture, writing)
+    - STAGE THREE started five hundred years ago. (Science, Print)
+    - "STAGE FOUR is our current evolutionary stage." (PEERAGOGY?,telecommunication)
+    - Education and society 
+      * "We can say that EDUCATION AND THE SOCIETY ARE IN A CO-EVOLUTIONARY RELATIONSHIP." 
+      * "The education we offer reflects perceptions and practices based on the societal image of the industrial age." 
+      * "On the other hand, when a new image leads socio-cultural evolution, it can exert -- as Polak (1973) called it -- a 'magnetic pull' toward the future."
+    - Image "You see things as they are and ask: WHY? But I dream things that never were and ask: WHY NOT?" (George Bernard Shaw) "Staying within the frame of reference of the existing system and focusing on its problems hinders the RE-IMAGING of education." "rather than asking lots of questions about what is wrong with our existing system... we should dream of kinds of education that never were and make the dream come true by design."
+    - DESIGN IS FUTURE CREATING AND NOT FUTURE GUESSING. "In education it means taking responsibility for designing systems ... that enable and empower future generations to direct their own lives and shape their own destiny."
+    - Levels, Scope, Patterns of Interaction
+      * Learning experience  Existing system            Information exchange
+      * Instruction          Issues in the environment  Cooperation         
+      * Administration       Community                  Coordination        
+      * Governance           Larger Society             Integration         
+    - "The GOVERNANCE LEVEL is in focus when the purpose of education is indoctrination and enculturation. Top decision makers (in the government or in religious institutions) define policies and regulations, and mandate uniform curriculum and instruction."
+    - "INTEGRATION is the most intensive and the highest form of inter-organizational arrangement of creating systemic relationships. If integration were to be considered, the entity that we now call school might become a component of a community-wide system of learning and human development."
+    - Example: The image reflects focus on the learning-experience level with arrangements made in the environment of the learner by which the learner is enabled to fully realize his or her potential as an individual and as a participating and productive member of the society.
+    - Vitruvius "The science of the architect depends upon many disciplines and various apprenticeships which are carried out in other arts," and "technology sets forth and explains things wrought in accordance with technical skills and methods."
+    - Jumping Mouse: The mouse left the well-known home ground and, encouraged by the frog, dared to jump high (transcending) and capture the image of the sacred mountains (envisioning). He then embarked on an arduous journey (the design journey), during which he had to give up his sight (leaving the past behind) in order to be guided to the top of the sacred mountain, where he became transformed into an eagle (the transformation phase of design).
+    - https://people.bath.ac.uk/mnspwr/doc_theses_links/pdf/dt_gm_appendixc.pdf
+    - Bridge's transition: We have to let go of the old reality, the old setting, the old thinking.  The first step is "letting go," leaving behind and transcending. The second step is envisioning what should become... which happens in a "neutral zone" of creativity, renewal, and design.  Then comes the third step, the transition into the new reality (transformation by design).
+    - Transition details
+      * "Mark the endings"
+      * "Treat the past with respect"
+      * "Let people take a piece of the old way with them"
+      * "Show how endings ensure continuity of what really matters"
+    - Appendix  "This article describes a general approach and a specific strategy for effecting the needed structural changes, and, also describes some initial progress on implementing that strategy."
+    - The major structural aspects of our present system include:
+      * group learning
+      * constant rotation
+      * time-based grade levels
+      * isolation
+      * administrative organization
+    - Horse -> Railroad -> Airplane
+    - One room school house -> Industrial model of education -> ...
+    - "Many solutions that are initially thought of as unworkable under current constraints, are in fact workable... much better results are achieved by initially thinking in the ideal."
+    - https://link.springer.com/article/10.1007/BF02905306
+    - https://www.researchgate.net/publication/225459686_The_Search_for_Meaningful_Reform_A_Third-Wave_Educational_System_38/link/02e7e5380ab6b103b4000000/download
 
 - 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
 - 27th [Wrap of the pilot course](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) by Joe Yesterday we concluded the (first) Peeragogy Innovations Pilot course.
@@ -187,11 +130,18 @@ https://www.researchgate.net/publication/225459686_The_Search_for_Meaningful_Ref
     - As an endorsement of the basic Peeragogical Innovations course model, Charlie and Charlotte are intending to meet next week to discuss Pilot 2!  That meeting will take place on Thursday April 2.  Note that the timezone differences will reset then, details for the meeting will be announced closer to the date.
 
 ### Additional activities
-
+- Discussing [options for finding times to meet](https://groups.google.com/d/msg/peeragogy/UKUM9bq_rkM/2fNWSlM3AQAJ)
 - Thinking about [crowdsourced responses to COVID-19](https://groups.google.com/d/msg/peeragogy/yj-bM5byNgk/gOlQ4QlWBAAJ) and approaches to the [challenge we face](https://groups.google.com/d/msg/peeragogy/cTsYe_9fqxY/cl_4BOVAAQAJ)
 - Checking out 
- - A [new podcast](https://groups.google.com/d/msg/peeragogy/zohA5-t_LJc/y2zT5XrJAgAJ) from the [Co-operative College](https://www.co-op.ac.uk/), a distinctly peeragogical endeavor
- - New tools: for [workshops](https://groups.google.com/d/msg/peeragogy/VcJkcuPafFo/vowO6P1rIwAJ), [converting docs to markdown](https://groups.google.com/d/msg/peeragogy/wVkD4eKOxI8/e1YYo8ZsIwAJ), [organizing notes](https://groups.google.com/d/msg/peeragogy/_WrT-VnSDP8/nGyRFLPhAAAJ), [whiteboarding](https://groups.google.com/d/msg/peeragogy/peZrWlkaO6A/LpWe16Z8IwAJ), 
+    - A [digital pedagogy project](https://groups.google.com/d/msg/peeragogy/BMjC5HdnSfQ/5kSJcOmbAQAJ)
+    - A [new podcast](https://groups.google.com/d/msg/peeragogy/zohA5-t_LJc/y2zT5XrJAgAJ) from the [Co-operative College](https://www.co-op.ac.uk/), a distinctly peeragogical institution
+    - A [social media and politics discussion](https://groups.google.com/d/msg/peeragogy/lAHOt1i88Rw/4lPy_KWMCgAJ)
+    - Cool tools: 
+        - for [workshops](https://groups.google.com/d/msg/peeragogy/VcJkcuPafFo/vowO6P1rIwAJ), 
+        - [converting docs to markdown](https://groups.google.com/d/msg/peeragogy/wVkD4eKOxI8/e1YYo8ZsIwAJ), 
+        - [organizing notes](https://groups.google.com/d/msg/peeragogy/_WrT-VnSDP8/nGyRFLPhAAAJ), 
+        - [whiteboarding](https://groups.google.com/d/msg/peeragogy/peZrWlkaO6A/LpWe16Z8IwAJ), 
+        - [references](https://groups.google.com/d/msg/peeragogy/TdfVF0Qc_tw/oFoDMmP-AgAJ)
 - Looking for [help with our technical work](https://groups.google.com/d/msg/peeragogy/-AMCuGYyn1c/KMyW2YGiCAAJ) that is mostly done on GitHub
 - Feedback from the Experimental College about Joe's [Course Proposal for Fall 2020](https://groups.google.com/d/msg/peeragogy/bJIn_pyTTik/NiRIIbCYCAAJ)
 - We've been thinking a lot about futures, and [Joe found another opportunity for us to submit a paper](https://groups.google.com/d/msg/peeragogy/1T1b4VPwBO4/zgKxEgalCAAJ)
