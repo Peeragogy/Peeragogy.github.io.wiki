@@ -9,7 +9,9 @@ With each passing day we are learning more about COVID-19 and how to approach it
 
 ## What did we do in March?
 
+
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st
+- [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
 
 ### Course Sessions in March
 
