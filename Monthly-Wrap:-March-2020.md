@@ -11,7 +11,7 @@ With each passing day we are learning more about COVID-19 and how to approach it
 ## What did we do in March?
 
 
-- There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st
+- There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
 - [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
 
 ### Course Sessions in March
@@ -65,6 +65,8 @@ With each passing day we are learning more about COVID-19 and how to approach it
     - Peeragogy define it's mission so P2Pu could use it as aresource or co-op univestiy?
     - Return to Primavera paper and think about how we can apply it to the accelerator?
 - 20th
+    - Session was pushed from our usual Thursday to a Friday and we met briefly.
+- 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
     - Joe presented about the book [Designing Social Systems in a Changing World](http://www.worldcat.org/oclc/35657836) by Bela H Banathy from his [notes](https://github.com/holtzermann17/banathy-report/blob/master/notes.org) and we discussed it
     - Images: http://metameso.org/~joe/pics/spiral.png
       * Sources
@@ -124,8 +126,6 @@ With each passing day we are learning more about COVID-19 and how to approach it
     - "Many solutions that are initially thought of as unworkable under current constraints, are in fact workable... much better results are achieved by initially thinking in the ideal."
     - https://link.springer.com/article/10.1007/BF02905306
     - https://www.researchgate.net/publication/225459686_The_Search_for_Meaningful_Reform_A_Third-Wave_Educational_System_38/link/02e7e5380ab6b103b4000000/download
-
-- 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
 - 27th [Wrap of the pilot course](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) by Joe Yesterday we concluded the (first) Peeragogy Innovations Pilot course.
     - Although Tufts Experimental College didn't accept the full course for presentation Autumn 2020, I think it's safe to say that our online community got a lot out of the small-scale pilot. We relaxed all kinds of requirements from the course syllabus. Instead of keeping a diligent schedule of readings and discussions, most people read and shared just a bit for their turn.  The basic idea to have everyone do their own readings and focus the course time on sharing what we each learned seems to have worked very well.
     - Instead of challenging collaborative projects in the community, we had some small-scale adventures together.  A particular highlight was the screening and discussion of a short film "The Crossing" about trafficking and modern day slavery.  In this session we got to know folks involved with the Co-op University and Johnathan Worth of Think HubBub who facilitated the screening.  Thanks to Chris Meadows for setting this up!
@@ -133,6 +133,7 @@ With each passing day we are learning more about COVID-19 and how to approach it
     - As an endorsement of the basic Peeragogical Innovations course model, Charlie and Charlotte are intending to meet next week to discuss Pilot 2!  That meeting will take place on Thursday April 2.  Note that the timezone differences will reset then, details for the meeting will be announced closer to the date.
 
 ### Additional activities
+- Started [Folding](https://foldingathome.org/)
 - Discussing [options for finding times to meet](https://groups.google.com/d/msg/peeragogy/UKUM9bq_rkM/2fNWSlM3AQAJ)
 - Thinking about [crowdsourced responses to COVID-19](https://groups.google.com/d/msg/peeragogy/yj-bM5byNgk/gOlQ4QlWBAAJ) and approaches to the [challenge we face](https://groups.google.com/d/msg/peeragogy/cTsYe_9fqxY/cl_4BOVAAQAJ)
 - Checking out 
