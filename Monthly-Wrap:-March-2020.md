@@ -3,9 +3,10 @@
 # Peeragogy Monthly Wrap: 2020-03
 ## Intro
 
-With the vernal equinox behind us, those of us in the peeragogy project would like to wish you a happy spring, dear reader!
+With the vernal equinox behind us, those of us in the peeragogy project would like to wish you a happy spring, dear reader! On this lovely Wednesday, April 29th we wish you both a happy [National Poetry Month](https://poets.org/national-poetry-month) and happy [International Dance Day](https://www.international-dance-day.org/internationaldanceday.html)!
 
 With each passing day we are learning more about COVID-19 and how to approach its myriad challenges. Please stay well, dear reader. 
+
 
 ## What did we do in March?
 
@@ -64,7 +65,7 @@ With each passing day we are learning more about COVID-19 and how to approach it
     - Peeragogy define it's mission so P2Pu could use it as aresource or co-op univestiy?
     - Return to Primavera paper and think about how we can apply it to the accelerator?
 - 20th
-    - Joe presented about [Designing Social Systems in a Changing World](https://github.com/holtzermann17/banathy-report/blob/master/notes.org) and we discussed it
+    - Joe presented about the book [Designing Social Systems in a Changing World](http://www.worldcat.org/oclc/35657836) by Bela H Banathy from his [notes](https://github.com/holtzermann17/banathy-report/blob/master/notes.org) and we discussed it
     - Images: http://metameso.org/~joe/pics/spiral.png
       * Sources
           - Main sources:
