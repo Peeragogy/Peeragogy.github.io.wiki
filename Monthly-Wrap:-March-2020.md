@@ -40,6 +40,13 @@ We are going to close out the intro with Peeragogical Action Review, or PAR. We 
 
 ## What did we do in March?
 
+### Paper
+
+We formally started working on a submission for the call [for Papers for a Special Issue from the 3rd International Conference on Anticipation](https://www.journals.elsevier.com/futures/call-for-papers/3rd-international-conference-on-anticipation). Anticipation and future studies have been something we've been actively discussing since the Oslo conference. Right now it may feels like our ability to see what may be coming in the future is not at its best.
+
+We are planning to think about our work on patterns and how they could intersect with anticipation studies to give us better ways of preparing for possible futures.
+
+
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
 - [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
 
