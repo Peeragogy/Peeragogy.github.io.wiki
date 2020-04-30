@@ -104,7 +104,7 @@ Incorporate all the comments and ideas into the next version of the paper. Also 
 
 #### March 12th
 
-On the 12th, I presented about the [Modular Politics Paper](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit?usp=sharing) by Primavera De Filippi, Seth Frey, Nathan Schneider and Joshua Tan that was recommended by Paola Ricaurte.
+On the 12th, I presented about the [Modular Politics Paper](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I) by Primavera De Filippi, Seth Frey, Nathan Schneider and Joshua Tan that was recommended by Paola Ricaurte.
 
 Some of the ideas we discussed were:
 * What the authors are describing is a software for governance
