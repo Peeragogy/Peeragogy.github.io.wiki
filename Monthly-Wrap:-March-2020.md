@@ -112,7 +112,7 @@ Some of the ideas we discussed were:
 * Peer production communities are impoverished in terms of governance
 * And the paper authors came up with ideas of a solution: flexible participatory regimes!
 
-We then talked about the modular nature of the [Co-operative College](https://www.co-op.ac.uk)
+We then talked about the modular nature of the [Co-operative College](https://www.co-op.ac.uk):
 * In Co-Op U, they will be 1 organization, and there will be organizations 2 and 3 online, which they would like to generate units or modules about how you can work together online, and these can be shared. Students will be able to pick their route, and involve modules that will be studied at different parts of the overall organization.
 * Lines of communication open between Co-op U (e.g., nature of work changed over 100 years, with subtext of getting people working together online) and Peeragogy (with an overlapping theme)
 * It’s also a co-operative community of co-operatives, since all of the orgs involved are educational co-operatives. But bring them together within a wider co-operative. However, this kind of model cuts across the student/regulatory organizations. The Office of Students is a regulatory body that regulates who can get degrees. You have to go through several years before you have a federated model.
