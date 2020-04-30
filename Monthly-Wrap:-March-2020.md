@@ -175,7 +175,7 @@ will reset then, details for the meeting will be announced closer to the date.
 If you're interested, you can read the feedback from the Experimental College about Joe's original [Course Proposal for Fall 2020](https://groups.google.com/d/msg/peeragogy/bJIn_pyTTik/NiRIIbCYCAAJ).
 
 ### Additional activities
-- Started [Folding](https://foldingathome.org/)
+- Charlotte started [folding](https://foldingathome.org/)
 - Discussing [options for finding times to meet](https://groups.google.com/d/msg/peeragogy/UKUM9bq_rkM/2fNWSlM3AQAJ)
 - Thinking about [crowdsourced responses to COVID-19](https://groups.google.com/d/msg/peeragogy/yj-bM5byNgk/gOlQ4QlWBAAJ) and approaches to the [challenge we face](https://groups.google.com/d/msg/peeragogy/cTsYe_9fqxY/cl_4BOVAAQAJ)
 - Checking out 
