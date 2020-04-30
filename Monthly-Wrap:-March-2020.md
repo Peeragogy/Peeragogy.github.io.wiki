@@ -1,12 +1,42 @@
-**_This is the draft of our March 2020 peeragogy wrap!_**
-
 # Peeragogy Monthly Wrap: 2020-03
-## Intro
 
-With the vernal equinox behind us, those of us in the peeragogy project would like to wish you a happy spring, dear reader! On this lovely Wednesday, April 29th we wish you both a happy [National Poetry Month](https://poets.org/national-poetry-month) and happy [International Dance Day](https://www.international-dance-day.org/internationaldanceday.html)!
+## Introduction
 
-With each passing day we are learning more about COVID-19 and how to approach its myriad challenges. Please stay well, dear reader. 
+30 April 2020 - [CHICAGOLAND](https://en.wikipedia.org/wiki/Chicago_metropolitan_area) - Being here at the end of April and looking back to what we were doing at the beginning of March feels like a lot more than just a month has passed. We have all learned a lot since then including about doing things together online (video chats, watch parties, sharing methods for making masks, [telehealth](https://en.wikipedia.org/wiki/Telehealth), etc.), how to adjust our day to day lives, and more about COVID-19 itself plus how to approach its myriad challenges. 
 
+Please stay safe and healthy, dear reader.
+
+Another thing that happened in March was the [vernal equinox](https://en.wikipedia.org/wiki/March_equinox), also known as, the end of winter. With that behind us, on this lovely Thursday, April 30th all of us involved with peeragogy wish you a happy Spring, National Poetry Month, and happy [International Dance Day](https://en.unesco.org/commemorations/jazzday/)!
+
+In case this is your first time hearing about [peeragogy](http://peeragogy.github.io/), it is a "a flexible framework of techniques for peer learning and peer knowledge production."
+
+We are going to close out the intro with Peeragogical Action Review, or PAR. We are using this tool to go over what we learned and determine if any adjustments are necessary for our upcoming work.
+
+### PAR
+
+**Review the intention: what do we expect to learn or make together? **
+
+* Finish the initial version of the peeragogy course
+* Make progress on version 4 of the handbook
+* Work on a paper to submit
+* Share our ideas and methods with others
+* See if there are ways we can help or support others in time of COVID-19
+
+**Establish what is happening: what and how are we learning? **
+
+* We made progress on sharing and writing
+* The course was completed!
+* We got involved with some interesting COVID-19 projects
+
+**What are some different perspectives on what’s happening? **
+
+* I had fun, learned a lot, and was excited to complete the first course!
+* What do you think of what we did, dear reader?
+
+**What did we learn or change? **
+
+* Learned about how to run a course from start to finish
+* Watched how other groups of peers came together rapidly to produce some neat, timely, and helpful things for their fellow humans, including the [Coronavirus Tech Handbook](https://coronavirustechhandbook.com/home) and [shared medical supply designs](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR3ywrKd5wrzlPKD-mWkWLCyKO98zq_8OrxsQubX87euWLSscfdTxpsWV_8)
 
 ## What did we do in March?
 
