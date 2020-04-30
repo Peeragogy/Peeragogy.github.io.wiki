@@ -96,7 +96,7 @@ I felt like it was a productive session!
 
 ##### What did we learn or change? 
 
-Changed the paper Learned about CLA
+We changed the paper we learned about Causal Layered Analysis.
 
 ##### What else should we change going forward? 
 
