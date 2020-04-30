@@ -102,48 +102,32 @@ Changed the paper Learned about CLA
 
 Incorporate all the comments and ideas into the next version of the paper. Also some of us need to do our homework before the next class on Thursday the 12th (including me!)
 
-- 12th discussed the [Modular Politics Paper](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit?usp=sharing)
-    - Paola suggested something about [modular politics](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit)
-    - An approach to politics for online communities
-    - Creating governance in communities where this doesn't usually happen.
-    - How should economic power be distributed
-    - Peer production communities impoverished
-    - Reference the Iron Law of Oligarchy, the small group who developed it, diverge from "what is happening now". They did a great job outlining Shaw and Hill...
-    - And they came up with ideas of a solution
-    - Flexible participatory regimes!
-    - What the authors are describing is a software for governance
-    - Different pieces that fit, and what you use can feed back into the main repository of tools for governance and allow for more nuanced ways to do things.
-    - In our projects, there are all of these different things going on, and a bit of friction when you try to jump into a meeting on a platform when you haven't been there for a while.
-    - A protocol whereby you can motivate people who haven't been involved for a while to overcome the friction that was there and jump into it.
-    - In Co-Op U, they will be 1, and there will be orgs 2 and 3 online, which they would like to generate units or modules about how you can work together online, and these can be shared.
-    - Students will be able to pick their route, and involve modules that will be studied at different parts of the overall organization.
-    - CP: You're more focused on the actual learning and degrees? All the modules have their own mission... in the Peeragogy project we haven't necessarily defined the mission. Is Co-Op U about  the learning aspect, or more than that?
-    - CM: It's also a co-operative community of co-operatives, since all of the orgs involved are educational co-operatives. But bring them together within a wider co-operative. However, this kind of model cuts across the student/regulatory organizations. The Office of Students is a regulatory body that regulates who can get degrees. You have to go through several years before you have a federated model.
-    - JC How do you get to be in the Russell group?
-    - CM They are loosely associated 
-    - The originals draw together into interest groups. They work for a common interest but they don't co-operate
-    - Lines of communication open between Co-op U (e.g., nature of work changed over 100 years, with subtext of getting people working together online) and Peeragogy (with an overlapping theme)
-    - And getting people who are involved to make a commitment to get involved or discuss -- e.g. an issue in a learning or production envirnoment. Do we have enough people? Could we get together and apply our brain power no matter what the background is?
-    - CP: I have experienced this in my project, e.g., having this core group who don't know anything about concert production or rowing, but it is very useful to have the trusted group to bounce ideas off of.
-    - CM: Have they run in the past?
-    - JC: We definitley tried it. We didn't really formalize a process. Maybe we could set up modules? A lot of courses in UK are set up modularly or taught ... if 
-    - CD: For next iteration of the course we could include the Accelerator some way, and have that be part of the curriculum.  That would get more buy-in with people, helping people with their projects.
-    - CP: I think of this when I go around in my projects, and with the current crisis that is going on here... when I mention this, people get excited about getting some help thinking about things. 
-    - JC: Handbook 1.0, it was just the handbook, by 2 and 3 it was a complement to the accelerator.
-    - CP: It was also a book about how to make a book.
-    - JC: Look at modular politics - as a way to model the way different projects work.
-    - CM: Accelorators are really interesting.
-    - CD: Bonus course week next week: Joe to prepare talk about Banathy stuff.
-    - OpenEd 2014 gives some bones that we can build on.
-    - Application to peeragogy and related projects
-    - Us
-    - Roland's group
-    - Robert's group
-    - Different ways for groups to work together across organizations
-    - device for connecting different modules => reminder email
-    - image is what they're trying to do with cooperative unversity -> we might be org 1 / org 3 -> way that we want to work is generating units 
-    - Peeragogy define it's mission so P2Pu could use it as aresource or co-op univestiy?
-    - Return to Primavera paper and think about how we can apply it to the accelerator?
+#### March 12th
+
+On the twelfth I presented about the [Modular Politics Paper](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit?usp=sharing) by Primavera De Filippi, Seth Frey, Nathan Schneider, Joshua Tan that was recommended by Paola.
+
+Some of the ideas we discussed were:
+* What the authors are describing is a software for governance
+* Different pieces that fit, and what you use can feed back into the main repository of tools for governance and allow for more nuanced ways to do things.
+* Peer production communities are impoverished in terms of governance
+* And the paper authors came up with ideas of a solution: flexible participatory regimes!
+
+We then talked about the modular nature of the [Co-operative College](https://www.co-op.ac.uk/)
+* In Co-Op U, they will be 1 organization, and there will be organizations 2 and 3 online, which they would like to generate units or modules about how you can work together online, and these can be shared. Students will be able to pick their route, and involve modules that will be studied at different parts of the overall organization.
+* Lines of communication open between Co-op U (e.g., nature of work changed over 100 years, with subtext of getting people working together online) and Peeragogy (with an overlapping theme)
+* It's also a co-operative community of co-operatives, since all of the orgs involved are educational co-operatives. But bring them together within a wider co-operative. However, this kind of model cuts across the student/regulatory organizations. The Office of Students is a regulatory body that regulates who can get degrees. You have to go through several years before you have a federated model.
+
+##### Tried to connect the paper to our work
+* The image is what they're trying to do with cooperative university -> We might be organization 1 or organization 3 -> The way that we want to work is generating units
+* Talking about the intersections of modules led back into discussing our previous work on the handbook and different ways for groups to work together across organizations.
+* Handbook 1.0, it was just the handbook, by 2 and 3 it was a complement to the accelerator.
+* It was also a book about how to make a book.
+* Getting participants to make a commitment to get involved or discuss -- e.g. an issue in a learning or production environment. Do we have enough people? Could we get together and apply our brain power no matter what the background is?
+* A device for connecting different modules => reminder email
+* For next iteration of the course we could include the Accelerator some way, and have that be part of the curriculum. That would get more buy-in with people, helping people with their projects.
+* We should return to Primavera paper and think about how we can apply it to the accelerator?
+
+
 - 20th
     - Session was pushed from our usual Thursday to a Friday and we met briefly.
 - 26th [Video](https://drive.google.com/file/d/160srRaFOUz-mRq8ftdc3_1oYCn91fJ8I/view?usp=sharing)
