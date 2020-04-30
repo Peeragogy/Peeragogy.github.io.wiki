@@ -46,6 +46,17 @@ We formally started working on a submission for the call [for Papers for a Speci
 
 We are planning to think about our work on patterns and how they could intersect with anticipation studies to give us better ways of preparing for possible futures.
 
+## Handbook Writing and Web Version
+
+Writing out patterns is one thing. Putting them into practice and refining their use in your own work is a whole additional challenge!
+
+We have been meaning to for some time to fine tune how we implement the newcomer pattern designed to make our work as accessible, as possible for people coming to it for the first time. A few years ago we created a quickstart guide to help, but it had gotten out of date. Thankfully, last month, Joe vastly improved the guide, as you can see in this picture
+
+What do you think, dear reader? Is that helpful for you to figure out how to join us in the middle of the river as we are swimming down it together on our way to (hopefully) understand peer learning and peer production better?
+
+![Screenshot of updated peeragogy landing page](http://danoff.org/peeragogy-march-web-change.png)
+
+In addition, the Monday work session was used by peers to work on writing version 4 of the handbook.
 
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
 - [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
