@@ -64,7 +64,7 @@ Identifying instances of peeragogy "in the wild" is important for us to learn fr
 
 Certainly a handbook created by peers is something near and dear to our hearts as we have made a handbook of our own and are working on the next one! This group has taken it to a scale that we have not yet achieved in our years of work and done it in weeks. On March 10th [Newspeak House tweeted](https://twitter.com/nwspk/status/1237485109156163585) that they were starting a handbook full of resources for people across all sorts of groups to learn how they could respond to things in our coronavirus world. This was built off prior work they did with the UK Election Handbook. I got involved directly following a Facebook message Charlotte shared where they were looking for volunteers. I was not the only one, and soon they had over thousands of people a day viewing their Google Doc and a certain portion also editing. In an [interview with Tech.London](https://tech.london/news/5e96efa1ab1174001c17fa01) Nathan Young shared how “It turns out that Google Docs doesn’t particularly like 20,000 people viewing one document. So one of our technologists built something new in three days.” [JoeDocs](https://joedocs.com/) was is now what powers the thousand of views and edits the hanbdook receives.
 
-## MetaCAugs
+### MetaCAugs
 
 Another breed of "in the wild" peeragogy is seen weekly when Roland brings folks together in his MetaCAugs group to discuss cool new ideas and learn from one another. In our January wrap I shared details about how his reading group went through the third edition of the handbook. They are now talking a lot about future studies and other interesting topics! This [video of their March 24th meeting](https://youtu.be/X7C4kjmWo5g) is a great example of peeragogy in action!
 
@@ -72,12 +72,36 @@ On the 31st Roland let Joe take the metaphorical mic and throw a [peeragogy part
  
 ### Course Sessions in March
 
-- 5th [Video](https://drive.google.com/file/d/1W1MaE6xnMUktHmQ4PHcfMwk8Vsex6mt7/view?usp=sharing) and PAR:
-    1. Review the intention: what do we expect to learn or make together? We wanted to keep learning peeragogy as part of the course. Wanted to work on paper
-    2. Establish what is happening: what and how are we learning? We talked about the paper, our successes and failures and causal layered analysis Took lots of good notes on the Google doc
-    3. What are some different perspectives on what’s happening? I felt like it was a productive session!
-    4. What did we learn or change? Changed the paper Learned about CLA
-    5. What else should we change going forward? Incorporate all the comments and ideas into the next version of the paper. Also some of us need to do our homework before the next class on Thursday the 12th (including me!)
+In February we piloted a course on peeragogy. The idea of the course is teach new peers about what we are doing. One way to think of it to help people who want to learn how to cut hair and go to beauty school, then exit as professional hairdressers ready to work in a beauty salon or barber shop. In our scenario they would be ready to start their own peeragogical projects!
+
+In last month's [e-zine issue](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-February-2020) you can find links to videos and details about the February sessions.
+
+#### March 5th 
+
+- [Video](https://drive.google.com/file/d/1W1MaE6xnMUktHmQ4PHcfMwk8Vsex6mt7/view?usp=sharing) Recording
+
+We spent a lot of this session working on our paper for the anticipation conference as you can see in the Peeragogical Action Review I wrote afterwards. I revised the original slightly to correct grammar and spelling mistakes.
+
+##### Review the intention: what do we expect to learn or make together? 
+
+We wanted to keep learning peeragogy as part of the course and to work on the paper
+
+##### Establish what is happening: what and how are we learning? 
+
+We talked about the paper, our successes and failures and causal layered analysis. We took lots of good notes about these discussions on the Google doc
+
+##### What are some different perspectives on what’s happening? 
+
+I felt like it was a productive session!
+
+##### What did we learn or change? 
+
+Changed the paper Learned about CLA
+
+##### What else should we change going forward? 
+
+Incorporate all the comments and ideas into the next version of the paper. Also some of us need to do our homework before the next class on Thursday the 12th (including me!)
+
 - 12th discussed the [Modular Politics Paper](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit?usp=sharing)
     - Paola suggested something about [modular politics](https://docs.google.com/document/d/1c4vp4HQFYHNsFzm4rNo2uh4fU8Gonfu9nJOLpasel5I/edit)
     - An approach to politics for online communities
