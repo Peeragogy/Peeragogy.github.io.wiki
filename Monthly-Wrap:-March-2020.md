@@ -144,31 +144,35 @@ Some interesting nuggets were:
 * Bridge's transition: We have to let go of the old reality, the old setting, the old thinking. The first step is "letting go," leaving behind and transcending. The second step is envisioning what should become... which happens in a "neutral zone" of creativity, renewal, and design.
 * Then comes the third step, the transition into the new reality (transformation by design).
 * "We can say that EDUCATION AND THE SOCIETY ARE IN A CO-EVOLUTIONARY RELATIONSHIP." 
-** "The education we offer reflects perceptions and practices based on the societal image of the industrial age." 
-** "On the other hand, when a new image leads socio-cultural evolution, it can exert -- as Polak (1973) called it -- a 'magnetic pull' toward the future."
+    - "The education we offer reflects perceptions and practices based on the societal image of the industrial age." 
+    - "On the other hand, when a new image leads socio-cultural evolution, it can exert -- as Polak (1973) called it -- a 'magnetic pull' toward the future."
 * "You see things as they are and ask: WHY? But I dream things that never were and ask: WHY NOT?" (George Bernard Shaw) "Staying within the frame of reference of the existing system and focusing on its problems hinders the RE-IMAGING of education." "rather than asking lots of questions about what is wrong with our existing system... we should dream of kinds of education that never were and make the dream come true by design."
 * DESIGN IS FUTURE CREATING AND NOT FUTURE GUESSING. "In education it means taking responsibility for designing systems ... that enable and empower future generations to direct their own lives and shape their own destiny."
 * Focus on the learning-experience level with arrangements made in the environment of the learner by which the learner is enabled to fully realize his or her potential as an individual and as a participating and productive member of the society.
 * Vitruvius "The science of the architect depends upon many disciplines and various apprenticeships which are carried out in other arts," and "technology sets forth and explains things wrought in accordance with technical skills and methods."
 * Jumping Mouse: The mouse left the well-known home ground and, encouraged by the frog, dared to jump high (transcending) and capture the image of the sacred mountains (envisioning). He then embarked on an arduous journey (the design journey), during which he had to give up his sight (leaving the past behind) in order to be guided to the top of the sacred mountain, where he became transformed into an eagle (the transformation phase of design).
 * Transition details
-** "Mark the endings"
-** "Treat the past with respect"
-** "Let people take a piece of the old way with them"
-** "Show how endings ensure continuity of what really matters"
+    - "Mark the endings"
+    - "Treat the past with respect"
+    - "Let people take a piece of the old way with them"
+    - "Show how endings ensure continuity of what really matters"
 * Appendix "This article describes a general approach and a specific strategy for effecting the needed structural changes, and, also describes some initial progress on implementing that strategy."
-** "Many solutions that are initially thought of as unworkable under current constraints, are in fact workable... much better results are 
+    - "Many solutions that are initially thought of as unworkable under current constraints, are in fact workable... much better results are 
 achieved by initially thinking in the ideal."
 
 Our conversations also included this paper [The search for meaningful reform: A third-wave educational system](https://link.springer.com/article/10.1007/BF02905306) by Charles M. Reigeluth
 
 To dig deeper into the book and paper please read Joe's fabulous  [notes](https://github.com/holtzermann17/banathy-report/blob/master/notes.org).
 
-- 27th [Wrap of the pilot course](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) by Joe Yesterday we concluded the (first) Peeragogy Innovations Pilot course.
-    - Although Tufts Experimental College didn't accept the full course for presentation Autumn 2020, I think it's safe to say that our online community got a lot out of the small-scale pilot. We relaxed all kinds of requirements from the course syllabus. Instead of keeping a diligent schedule of readings and discussions, most people read and shared just a bit for their turn.  The basic idea to have everyone do their own readings and focus the course time on sharing what we each learned seems to have worked very well.
-    - Instead of challenging collaborative projects in the community, we had some small-scale adventures together.  A particular highlight was the screening and discussion of a short film "The Crossing" about trafficking and modern day slavery.  In this session we got to know folks involved with the Co-op University and Johnathan Worth of Think HubBub who facilitated the screening.  Thanks to Chris Meadows for setting this up!
-    - I had hoped that the seminar-style Thursday sessions would proceed in tandem with hands on collaborative writing sessions to improve the Handbook.  That too was more fitful than disciplined, but we did often meet on Mondays to check in about Handbook progress.  My next goal here is to convert the book to a Tufte layout.  We also made progress on a paper for Futures; work continues there.  Many TODO items remain for the Handbook, going back (at least) to Roland's reading group, which inspired the Pilot Course.
-    - As an endorsement of the basic Peeragogical Innovations course model, Charlie and Charlotte are intending to meet next week to discuss Pilot 2!  That meeting will take place on Thursday April 2.  Note that the timezone differences will reset then, details for the meeting will be announced closer to the date.
+#### Course Wrap
+The day following the last session, Joe [wrote a wrap](https://groups.google.com/d/msg/peeragogy/dm5gADSY5yU/_ro62pNoAgAJ) of the (first) Peeragogy Innovations Pilot course.
+- Although Tufts Experimental College didn't accept the full course for presentation Autumn 2020, I think it's safe to say that our online community got a lot out of the small-scale pilot. We relaxed all kinds of requirements from the course syllabus. Instead of keeping a diligent schedule of readings and discussions, most people read and shared just a bit for their turn.  The basic idea to have everyone do their own readings and focus the course time on sharing what we each learned seems to have worked very well.
+- Instead of challenging collaborative projects in the community, we had some small-scale adventures together.  A particular highlight was the screening and discussion of a short film "The Crossing" about trafficking and modern day slavery.  In this session we got to know folks involved with the Co-op University and Johnathan Worth of Think HubBub who facilitated the screening.  Thanks to Chris Meadows for setting this up!
+- I had hoped that the seminar-style Thursday sessions would proceed in tandem with hands on collaborative writing sessions to improve the Handbook.  That too was more fitful than disciplined, but we did often meet on Mondays to check in about Handbook progress.  My next goal here is to convert the book to a Tufte layout.  We also made progress on a paper for Futures; work continues there.  Many TODO items remain for the Handbook, going back (at least) to Roland's reading group, which inspired the Pilot Course.
+- As an endorsement of the basic Peeragogical Innovations course model, Charlie and Charlotte are intending to meet next week to discuss Pilot 2!  That meeting will take place on Thursday April 2.  Note that the timezone differences 
+will reset then, details for the meeting will be announced closer to the date.
+
+If you're interested, you can read the feedback from the Experimental College about Joe's original [Course Proposal for Fall 2020](https://groups.google.com/d/msg/peeragogy/bJIn_pyTTik/NiRIIbCYCAAJ).
 
 ### Additional activities
 - Started [Folding](https://foldingathome.org/)
@@ -185,7 +189,6 @@ To dig deeper into the book and paper please read Joe's fabulous  [notes](https:
         - [whiteboarding](https://groups.google.com/d/msg/peeragogy/peZrWlkaO6A/LpWe16Z8IwAJ), 
         - [references](https://groups.google.com/d/msg/peeragogy/TdfVF0Qc_tw/oFoDMmP-AgAJ)
 - Looking for [help with our technical work](https://groups.google.com/d/msg/peeragogy/-AMCuGYyn1c/KMyW2YGiCAAJ) that is mostly done on GitHub
-- Feedback from the Experimental College about Joe's [Course Proposal for Fall 2020](https://groups.google.com/d/msg/peeragogy/bJIn_pyTTik/NiRIIbCYCAAJ)
 - We've been thinking a lot about futures, and [Joe found another opportunity for us to submit a paper](https://groups.google.com/d/msg/peeragogy/1T1b4VPwBO4/zgKxEgalCAAJ)
 - What can we learn from Jimmy Wales about how he [Wikipeida was built](https://groups.google.com/d/msg/peeragogy/G662u8avZ-M/bD1htD82CAAJ)
 
