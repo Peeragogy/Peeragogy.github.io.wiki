@@ -64,10 +64,12 @@ Identifying instances of peeragogy "in the wild" is important for us to learn fr
 
 Certainly a handbook created by peers is something near and dear to our hearts as we have made a handbook of our own and are working on the next one! This group has taken it to a scale that we have not yet achieved in our years of work and done it in weeks. On March 10th [Newspeak House tweeted](https://twitter.com/nwspk/status/1237485109156163585) that they were starting a handbook full of resources for people across all sorts of groups to learn how they could respond to things in our coronavirus world. This was built off prior work they did with the UK Election Handbook. I got involved directly following a Facebook message Charlotte shared where they were looking for volunteers. I was not the only one, and soon they had over thousands of people a day viewing their Google Doc and a certain portion also editing. In an [interview with Tech.London](https://tech.london/news/5e96efa1ab1174001c17fa01) Nathan Young shared how “It turns out that Google Docs doesn’t particularly like 20,000 people viewing one document. So one of our technologists built something new in three days.” [JoeDocs](https://joedocs.com/) was is now what powers the thousand of views and edits the hanbdook receives.
 
+## MetaCAugs
 
-- There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
-- [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
+Another breed of "in the wild" peeragogy is seen weekly when Roland brings folks together in his MetaCAugs group to discuss cool new ideas and learn from one another. In our January wrap I shared details about how his reading group went through the third edition of the handbook. They are now talking a lot about future studies and other interesting topics! This [video of their March 24th meeting](https://youtu.be/X7C4kjmWo5g) is a great example of peeragogy in action!
 
+On the 31st Roland let Joe take the metaphorical mic and throw a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ)! Check out the [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw) to read about how it went! :)
+ 
 ### Course Sessions in March
 
 - 5th [Video](https://drive.google.com/file/d/1W1MaE6xnMUktHmQ4PHcfMwk8Vsex6mt7/view?usp=sharing) and PAR:
