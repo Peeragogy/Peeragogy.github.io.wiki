@@ -46,7 +46,7 @@ We formally started working on a submission for the call [for Papers for a Speci
 
 We are planning to think about our work on patterns and how they could intersect with anticipation studies to give us better ways of preparing for possible futures.
 
-## Handbook Writing and Web Version
+### Handbook Writing and Web Version
 
 Writing out patterns is one thing. Putting them into practice and refining their use in your own work is a whole additional challenge!
 
@@ -57,6 +57,13 @@ What do you think, dear reader? Is that helpful for you to figure out how to joi
 ![Screenshot of updated peeragogy landing page](http://danoff.org/peeragogy-march-web-change.png)
 
 In addition, the Monday work session was used by peers to work on writing version 4 of the handbook.
+
+### Cornoavirus Tech Handbook
+
+Identifying instances of peeragogy "in the wild" is important for us to learn from other groups of peers around the world as they work to get things done. It helps us better define what peeragogy is and to learn things we can use to improve our own work. One of the most impressive examples I have ever seen is the work being done by the volunteer librarians on the (http://coronavirustechhandbook.com/home)[Coronavirus Tech Handbook].
+
+Certainly a handbook created by peers is something near and dear to our hearts as we have made a handbook of our own and are working on the next one! This group has taken it to a scale that we have not yet achieved in our years of work and done it in weeks. On March 10th [Newspeak House tweeted](https://twitter.com/nwspk/status/1237485109156163585) that they were starting a handbook full of resources for people across all sorts of groups to learn how they could respond to things in our coronavirus world. This was built off prior work they did with the UK Election Handbook. I got involved directly following a Facebook message Charlotte shared where they were looking for volunteers. I was not the only one, and soon they had over thousands of people a day viewing their Google Doc and a certain portion also editing. In an [interview with Tech.London](https://tech.london/news/5e96efa1ab1174001c17fa01) Nathan Young shared how “It turns out that Google Docs doesn’t particularly like 20,000 people viewing one document. So one of our technologists built something new in three days.” [JoeDocs](https://joedocs.com/) was is now what powers the thousand of views and edits the hanbdook receives.
+
 
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
 - [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
