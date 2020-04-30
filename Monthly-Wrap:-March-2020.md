@@ -14,7 +14,7 @@ We are going to close out the intro with Peeragogical Action Review, or PAR. We 
 
 ### PAR
 
-**Review the intention: what do we expect to learn or make together? **
+#### Review the intention: what do we expect to learn or make together?
 
 * Finish the initial version of the peeragogy course
 * Make progress on version 4 of the handbook
@@ -22,24 +22,23 @@ We are going to close out the intro with Peeragogical Action Review, or PAR. We 
 * Share our ideas and methods with others
 * See if there are ways we can help or support others in time of COVID-19
 
-**Establish what is happening: what and how are we learning? **
+#### Establish what is happening: what and how are we learning?
 
 * We made progress on sharing and writing
 * The course was completed!
 * We got involved with some interesting COVID-19 projects
 
-**What are some different perspectives on what’s happening? **
+#### What are some different perspectives on what’s happening?
 
 * I had fun, learned a lot, and was excited to complete the first course!
 * What do you think of what we did, dear reader?
 
-**What did we learn or change? **
+#### What did we learn or change?
 
 * Learned about how to run a course from start to finish
 * Watched how other groups of peers came together rapidly to produce some neat, timely, and helpful things for their fellow humans, including the [Coronavirus Tech Handbook](https://coronavirustechhandbook.com/home) and [shared medical supply designs](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR3ywrKd5wrzlPKD-mWkWLCyKO98zq_8OrxsQubX87euWLSscfdTxpsWV_8)
 
 ## What did we do in March?
-
 
 - There was a [peeragogy party](https://groups.google.com/d/msg/peeragogy/HaUdsEm8SZo/lcvbPq-9AwAJ) on the 31st [notes](https://hackmd.io/4RET3RUoQJ6WLih_5OarMw)
 - [MetaCAugs Meeting](https://youtu.be/X7C4kjmWo5g) on March 24th is an example of peeragogy in action!
