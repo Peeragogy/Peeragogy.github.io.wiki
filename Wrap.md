@@ -2,8 +2,7 @@ This is where we will organize materials for the [e-zine](https://www.merriam-we
 
 # Currently Writing
 
-## Draft
-- [March 2020](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-March-2020)
+## April 2020 draft coming soon, stay tuned!
 
 # Previously
 
@@ -11,6 +10,7 @@ For February 2020 and going forward we're planning to publish the official one h
 
 ## Published versions
 
+- [March 2020](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-March-2020)
 - [2020 February](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-February-2020)
    - Download EPUB and PDF versions from [this post in our Google Group](https://groups.google.com/d/msg/peeragogy/uGCY0l8FzdY/_q2SDMV4AwAJ)
 
