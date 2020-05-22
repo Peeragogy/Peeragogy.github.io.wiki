@@ -29,9 +29,9 @@ These blog posts will be  skeletons for mini versions of the handbook on specifi
 * Facebook: [https://www.facebook.com/peeragogy](https://www.facebook.com/peeragogy)
 * GitHub: [https://github.com/Peeragogy](https://github.com/Peeragogy)
 
-## About this Page
+## Licensing of this Resource
 
-[Original text](https://groups.google.com/d/msg/peeragogy/HrFsVITmmzM/QyR4OKgiEQAJ) on this page by [Charlie Danoff](http://danoff.org) dedicated to the Public Domain, as specified below.
+[Original text](https://groups.google.com/forum/#!msg/peeragogy/HrFsVITmmzM/QyR4OKgiEQAJ) by [Charlie Danoff](http://danoff.org) dedicated to the Public Domain, as specified below.
 
 This work has been released into the [public domain](https://en.wikipedia.org/wiki/Public_domain) by its author, [Charlie Danoff](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff). This applies worldwide. In some countries this may not be legally possible; if so: [Charlie Danoff](https://en.wikiversity.org/wiki/User:Charles_Jeffrey_Danoff) grants anyone the right to use this work **for any purpose**, without any conditions, unless such conditions are required by law.
 
