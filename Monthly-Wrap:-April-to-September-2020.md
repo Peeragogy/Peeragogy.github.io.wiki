@@ -71,7 +71,7 @@ I was then pleasantly surprised to join one of the Wrap production meetings and 
 
 Still, if enough people opted in, I think this kind of thing could be really powerful. Imagine if everyone attending a meeting shared a short written check-in with each other before the meeting, saying how things are going, and what's on their mind. This would be quick to prepare, quick to read, and it could help everyone make the most of their time in the meeting. High-priority concerns might get some direct attention, and there would be less chance of anyone being tone-deaf to someone else's concerns. For now, this is just a proposal, but it could quickly start to become a reality. Like the PAR I think this could significantly improve our way of working together. But, before we go much further with this, I hope everyone will consider sharing any preliminary reflections or concerns about the proposal!
 
-## Random Cool Ideas of Note
+## Random Tidbits
 
 - [Oracle for Transfeminist Technologies](https://www.codingrights.org/crtlz-ai-zine-fair-barcelona/) is a "a hands-on card deck designed to help us collectively envision and share ideas for transfeminist technologies from the future."
 
@@ -79,8 +79,9 @@ Still, if enough people opted in, I think this kind of thing could be really pow
 
 - An [Open Educational Resources coalition](https://en.unesco.org/news/launch-unesco-dynamic-coalition-open-education-resources-oer) was launched by the United Nations Educational, Scientific, and Cultural Organization.
 
-- [Justice in June]([https://justiceinjune.org/) started as a [Google Doc](https://docs.google.com/document/d/1H-Vxs6jEUByXylMS2BjGH1kQ7mEuZnHpPSs1Bpaqmw0/preview?pru=AAABcuHHGY8*kgSJ0R-Yaw9gRE0Ys7yodg) by Bryanna Wallace and Autumn Gupta to give people a structured approach to learn about racial injustice, breaking it down into 10, 25, and 45 minutes per day increments as is detailed in [article]this (https://dornsife.usc.edu/news/stories/3242/usc-alumnae-create-website-to-fight-racism/).
+- [Justice in June]([https://justiceinjune.org/) started as a [Google Doc](https://docs.google.com/document/d/1H-Vxs6jEUByXylMS2BjGH1kQ7mEuZnHpPSs1Bpaqmw0/preview?pru=AAABcuHHGY8*kgSJ0R-Yaw9gRE0Ys7yodg) by Bryanna Wallace and Autumn Gupta to give people a structured approach to learn about racial injustice, breaking it down into 10, 25, and 45 minutes per day increments as is detailed in [this article](https://dornsife.usc.edu/news/stories/3242/usc-alumnae-create-website-to-fight-racism/).
 
+- Yours truly was [interviewed by the talented people working on the Coronavirus Tech Handbook](https://us19.campaign-archive.com/?u=a9916670324642ca86ad95ab4&id=5a051750f4).
 
 ## Mixtape
 
