@@ -2,7 +2,7 @@
 
 ## Introduction
 
-30 October 2020 - CHICAGOLAND - Hello again, dear reader and happy Friday!
+30 October 2020 - CHICAGOLAND - Hello again, dear reader, and happy Friday!
 
 It is with a bounce in my keyboard click that I greet you with this fresh wrap-up of our activities from April to September! We have made [supercalifragilisticexpialidocious](https://en.wiktionary.org/wiki/supercalifragilisticexpialidocious#Adjective) progress on our paper, course, software, podcast, and more!! :-)
 
