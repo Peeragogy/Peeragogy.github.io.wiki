@@ -37,7 +37,7 @@ For the shortform version of Peeragogy activities over the past six months, peep
 
 Following our engaging first semester of the Course in early 2020 (read our [March wrap](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-March-2020) for details) led by Joe Corneli, we completed semester two in April and May. Charlotte Pierce and myself, Charlie, co-organized and participants included Vitor Bruno and Hermano Cintra out of Brazil. One of the highlights was a powerful presentation Hermano did on digital collaboration in open-source communities ([download the slides](https://github.com/Peeragogy/course/raw/master/Presentation%20Peeragogy.pptx)). You can find [details about the sessions and some videos on the syllabus](https://github.com/Peeragogy/course/blob/master/semester2.md).
 
-Additionally in August we submitted a [second proposal to Tufts University to teach a course](https://groups.google.com/g/peeragogy/c/1sHBvhvhbGY/m/cL4AqFUOAgAJ) that 
+Additionally in August we submitted a [second proposal to Tufts University to teach a course](https://groups.google.com/g/peeragogy/c/1sHBvhvhbGY/m/cL4AqFUOAgAJ) that [was not accepted](https://groups.google.com/g/peeragogy/c/NFvRgV96r54/m/Na7hd9rIAQAJ), but that's okay. We'll continue to refine the course and plan to offer it again!
 
 ## Paper
 
