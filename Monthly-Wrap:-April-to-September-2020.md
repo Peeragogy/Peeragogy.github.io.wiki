@@ -1,7 +1,5 @@
 # Peeragogy Monthly Wrap: 2020-04 to 2020-09
 
-April to September Wrap
-
 ## Introduction
 
 30 October 2020 - CHICAGOLAND - Hello again, dear reader and happy Friday!
