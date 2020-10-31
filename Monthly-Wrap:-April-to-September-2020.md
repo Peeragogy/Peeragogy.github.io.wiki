@@ -61,7 +61,7 @@ I read about the power of check-ins and clear communication in “Don’t Hold M
 
 > “‘It is nice to meet you,’ he started, but then he screwed his face up […] ‘But you’re so fast. You’re like a volcano. I don’t know how I feel about you. Sometimes I want to run away.’” (p. 61)
 
-> “The Germans frequently ask each other a question that I’d never heard before. Ever. Well, except maybe at the doctor’s. And it was this:  	‘How are you feeling in your body?’” (p. 63)
+> “The Germans frequently ask each other a question that I’d never heard before. Ever. Well, except maybe at the doctor’s. And it was this: ‘How are you feeling in your body?’” (p. 63)
 
 Lucy ultimately learns to overcome her apprehensions, and is honest with her crush (the Dark-Haired German) about how she feels about him. Things go quite well for them after that! I might not have made much of all this, if I hadn’t just read something related in another book, “Designing Your Life” by Bill Burnett and Dave Evans (Knopf Doubleday, 2016).
 
