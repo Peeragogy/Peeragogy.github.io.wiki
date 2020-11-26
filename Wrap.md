@@ -32,4 +32,5 @@ October 2020 draft in development
 
 # Copyright
 
-Dedicated to the Public Domain under the same [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/) as the [Handbook](www.peeragogy.org).
+* Copyright of images, layouts, fonts, and other items as noted.
+* Text of the issues by Charlie Danoff are dedicated to the Public Domain under the same [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/) as the [Handbook](www.peeragogy.org).
