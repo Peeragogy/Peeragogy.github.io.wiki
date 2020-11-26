@@ -2,11 +2,14 @@ This is home of the monthly [peeragogy](https://peeragogy.org) [wrap](https://pe
 
 # Current Issue
 
-- [April to September 2020](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-April-to-September-2020)
+April to September 2020
+- Recommended way to read is by [downloading the PDF](https://github.com/Peeragogy/Peeragogy.github.io/raw/ca3f5da65a9af33f042fe3da6d160afa85eadee1/Peeragogy-Wrap-April-to-September-2020.pdf) 
+- Announcement on the [peeragogy Google Group mailing list](https://groups.google.com/g/peeragogy/c/xzouR3TWZBM/m/EM6uPifiBAAJ)
+- Web page in [markdown](https://github.com/Peeragogy/Peeragogy.github.io/wiki/Monthly-Wrap:-April-to-September-2020)
 
 # Next Issue
 
-- October 2020 draft in development
+October 2020 draft in development
 
 # Previously
 
