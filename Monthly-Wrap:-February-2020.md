@@ -87,7 +87,7 @@ We’ve been intrigued by the work of some innovative, impressive projects launc
 
 - The [Coronavirus Tech Handbook](https://coronavirustechhandbook.com/home) “provides a space for technologists, civic organisations, public & private institutions, researchers and specialists of all kinds to collaborate on a rapid and sophisticated response to the coronavirus outbreak and subsequent impacts. It is a quickly evolving resource with thousands of active expert contributors.”
     - There are details about how to help on their [Librarians](https://coronavirustechhandbook.com/librarians) page and you can join their [WhatsApp chat](https://chat.whatsapp.com/Ijf1HiOWNph7UDiNI5bL0n) 
-- [Open Source COVID19 Medical Supplies](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR3ywrKd5wrzlPKD-mWkWLCyKO98zq_8OrxsQubX87euWLSscfdTxpsWV_8) is crowdsourcing designs for physical tools people can use to fight the virus 
+- [Open Source COVID19 Medical Supplies](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview) is crowdsourcing designs for physical tools people can use to fight the virus 
     - There is lots of discussion and updates on their [Facebook group](https://www.facebook.com/groups/670932227050506/) 
 - Cartoon infographics from [Elanor Murray and team](https://github.com/eleanormurray/COVID_19) to help people understand what they can do to stay safe & healthy during the COVID19 pandemic
 - Educational resources [on Wikiversity](https://en.wikiversity.org/wiki/COVID-19)
